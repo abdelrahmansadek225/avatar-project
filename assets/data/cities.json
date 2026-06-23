@@ -1,0 +1,312 @@
+[
+  {
+    "id": "cairo",
+    "name": "Cairo",
+    "image": "assets/images/cities/cairo.jpg",
+    "shortDescription": "A layered capital where medieval lanes, Nile life, and a vast modern metropolis meet.",
+    "history": "Established by the Fatimids in 969 CE near earlier settlements, Cairo became a major seat of government, scholarship, trade, and the arts. Its historic core preserves exceptional Fatimid, Ayyubid, Mamluk, and Ottoman monuments, while the modern city grew outward around the Nile during the nineteenth and twentieth centuries.",
+    "geography": "Cairo stands on the eastern bank of the Nile just south of the river delta. The urban region extends across both banks and into desert satellite cities, with the Mokattam hills rising to the east.",
+    "population": "Approximately 10.3 million residents in the governorate.",
+    "touristAttractions": ["Historic Cairo", "Nile Corniche", "Al-Azhar Park"],
+    "famousPlaces": ["Egyptian Museum", "Khan el-Khalili", "Al-Azhar Mosque", "Cairo Citadel"],
+    "tourismInformation": "October to April offers the mildest weather. The metro is useful for central districts, while ride services are practical for longer trips. Allow separate days for Historic Cairo, Downtown, and museums."
+  },
+  {
+    "id": "alexandria",
+    "name": "Alexandria",
+    "image": "assets/images/cities/alexandria.jpg",
+    "shortDescription": "Egypt's Mediterranean city of sea breezes, cosmopolitan memory, and legendary learning.",
+    "history": "Founded by Alexander the Great in 331 BCE, Alexandria became the Ptolemaic capital and one of antiquity's greatest centers of knowledge. Its ancient library and lighthouse entered legend, while later communities gave the city a richly cosmopolitan character.",
+    "geography": "Alexandria stretches along roughly 40 kilometers of Mediterranean coastline on the western edge of the Nile Delta. Its harbors, beaches, and long Corniche define the city's relationship with the sea.",
+    "population": "Approximately 5.6 million residents in the governorate.",
+    "touristAttractions": ["Alexandria Corniche", "Royal Jewelry Museum", "Stanley Bridge"],
+    "famousPlaces": ["Bibliotheca Alexandrina", "Qaitbay Citadel", "Catacombs of Kom El Shoqafa", "Montaza Gardens"],
+    "tourismInformation": "Spring and autumn are comfortable for walking the Corniche. Trams and taxis cover the center; traffic grows busy in summer. Seafood restaurants and waterfront sunsets are local essentials."
+  },
+  {
+    "id": "giza",
+    "name": "Giza",
+    "image": "assets/images/cities/giza.jpg",
+    "shortDescription": "Home to the world's most iconic pyramid complex and the monumental Great Sphinx.",
+    "history": "Giza's plateau served as a royal necropolis during Egypt's Fourth Dynasty, when the pyramids of Khufu, Khafre, and Menkaure were built. The modern city expanded rapidly in the twentieth century as part of Greater Cairo.",
+    "geography": "Giza lies on the Nile's west bank, where fertile urban land meets the Western Desert. The pyramid plateau rises above the city at the desert edge.",
+    "population": "Approximately 9.6 million residents in the governorate.",
+    "touristAttractions": ["Giza Plateau", "Saqqara Necropolis", "Dahshur"],
+    "famousPlaces": ["Great Pyramid of Giza", "Great Sphinx", "Grand Egyptian Museum", "Saqqara"],
+    "tourismInformation": "Visit the plateau early for cooler temperatures and softer light. Wear sturdy shoes, carry water, and use official entrances and ticket offices. Saqqara is an excellent nearby day-trip extension."
+  },
+  {
+    "id": "luxor",
+    "name": "Luxor",
+    "image": "assets/images/cities/luxor.jpg",
+    "shortDescription": "An open-air museum built around the temples and royal necropolises of ancient Thebes.",
+    "history": "Ancient Thebes reached its height as Egypt's religious and political capital during the New Kingdom. Pharaohs built monumental temples on the east bank and tombs in the valleys of the west bank, leaving one of the world's richest archaeological landscapes.",
+    "geography": "Luxor occupies both banks of the Nile in Upper Egypt. The east bank contains the modern city and great temples, while the west bank opens toward limestone cliffs, agricultural villages, and desert necropolises.",
+    "population": "Approximately 1.4 million residents in the governorate.",
+    "touristAttractions": ["West Bank", "Valley of the Queens", "Medinet Habu"],
+    "famousPlaces": ["Karnak Temple", "Luxor Temple", "Valley of the Kings", "Hatshepsut Temple"],
+    "tourismInformation": "Plan at least two full days and start west-bank visits at opening time. Ferries cross the Nile affordably, and bicycles are popular in cooler months. A Luxor Pass can suit archaeology-focused itineraries."
+  },
+  {
+    "id": "aswan",
+    "name": "Aswan",
+    "image": "assets/images/cities/aswan.jpg",
+    "shortDescription": "A serene Nile city of granite islands, Nubian heritage, and golden desert scenery.",
+    "history": "Known in antiquity as Swenet, Aswan guarded Egypt's southern frontier and supplied prized granite for temples and monuments. Its position fostered exchange with Nubia and sub-Saharan Africa, traditions that remain central to the city's identity.",
+    "geography": "Aswan sits at the Nile's First Cataract, where the river winds between granite outcrops and islands. The surrounding landscape contrasts fertile riverbanks with the arid Eastern and Western deserts.",
+    "population": "Approximately 1.7 million residents in the governorate.",
+    "touristAttractions": ["Nubian Villages", "Aswan Botanical Garden", "Abu Simbel"],
+    "famousPlaces": ["Philae Temple", "Nubian Museum", "Elephantine Island", "Unfinished Obelisk"],
+    "tourismInformation": "Winter is ideal for Aswan's warm climate. Felucca trips are best around sunset, and Philae requires a short boat ride. Reserve a full day if adding Abu Simbel to the itinerary."
+  },
+  {
+    "id": "hurghada",
+    "name": "Hurghada",
+    "image": "assets/images/cities/hurghada.jpg",
+    "shortDescription": "A Red Sea gateway celebrated for coral reefs, island escapes, and year-round sunshine.",
+    "history": "Once a small fishing settlement, Hurghada developed into a major Red Sea resort from the late twentieth century. Its growth brought modern marinas and hotels alongside the older neighborhood of El Dahar.",
+    "geography": "Hurghada runs along Egypt's Red Sea coast between clear offshore waters and the Eastern Desert mountains. Nearby islands and reefs support a remarkable range of marine life.",
+    "population": "Approximately 250,000 residents in the city.",
+    "touristAttractions": ["Giftun Islands", "Red Sea reefs", "Eastern Desert"],
+    "famousPlaces": ["Giftun Islands", "Hurghada Marina", "El Dahar", "Sand City"],
+    "tourismInformation": "Diving and snorkeling operate throughout the year, with spring and autumn offering especially pleasant temperatures. Choose licensed operators and avoid touching coral. Desert trips can become cold after sunset."
+  },
+  {
+    "id": "sharm-el-sheikh",
+    "name": "Sharm El Sheikh",
+    "image": "assets/images/cities/sharm-el-sheikh.jpg",
+    "shortDescription": "A Sinai resort framed by dramatic mountains and some of the Red Sea's finest reefs.",
+    "history": "Sharm El Sheikh grew from a strategic coastal settlement into an international resort and conference destination. Its modern identity is closely tied to marine conservation and the protected landscapes of southern Sinai.",
+    "geography": "The city occupies the southern tip of the Sinai Peninsula between the Gulf of Aqaba and Gulf of Suez. Rugged desert mountains descend toward bays, beaches, and coral-rich waters.",
+    "population": "Approximately 100,000 residents in the city.",
+    "touristAttractions": ["Ras Mohammed National Park", "Tiran Island", "Nabq Protectorate"],
+    "famousPlaces": ["Ras Mohammed National Park", "Naama Bay", "SOHO Square", "Old Market"],
+    "tourismInformation": "Pack reef-safe sun protection and book registered dive centers. Ras Mohammed rewards an early start, while evenings are lively around Naama Bay and the Old Market. Sinai mountain excursions need reputable guides."
+  },
+  {
+    "id": "port-said",
+    "name": "Port Said",
+    "image": "assets/images/cities/port-said.jpg",
+    "shortDescription": "A maritime city at the Mediterranean entrance to the Suez Canal.",
+    "history": "Founded in 1859 during construction of the Suez Canal, Port Said quickly became an international port. Its architecture and social history reflect the canal, global shipping, and the city's role in modern Egyptian events.",
+    "geography": "Port Said stands on the Mediterranean coast at the canal's northern entrance, opposite Port Fouad. Lake Manzala lies to the west and the narrow canal corridor extends southward.",
+    "population": "Approximately 800,000 residents in the governorate.",
+    "touristAttractions": ["Suez Canal waterfront", "Port Fouad", "Lake Manzala"],
+    "famousPlaces": ["Suez Canal Authority Building", "Port Said Lighthouse", "Military Museum", "Port Fouad"],
+    "tourismInformation": "The waterfront is pleasant on foot, especially in spring and autumn. Take the public ferry to Port Fouad for canal views, and try the city's fish market for a classic local meal."
+  },
+  {
+    "id": "ismailia",
+    "name": "Ismailia",
+    "image": "assets/images/cities/ismailia.jpg",
+    "shortDescription": "A green canal city known for gardens, colonial-era streets, and calm lakeside views.",
+    "history": "Ismailia was founded in the 1860s as the administrative base for Suez Canal construction and named for Khedive Ismail. Planned boulevards, villas, and gardens preserve elements of its nineteenth-century character.",
+    "geography": "The city sits on the west bank of the Suez Canal beside Lake Timsah, approximately midway between Port Said and Suez. Freshwater canals and planted avenues soften the surrounding desert setting.",
+    "population": "Approximately 1.5 million residents in the governorate.",
+    "touristAttractions": ["Lake Timsah", "Suez Canal promenade", "Fayed beaches"],
+    "famousPlaces": ["Lake Timsah", "Ismailia Museum", "De Lesseps House", "Suez Canal promenade"],
+    "tourismInformation": "Ismailia works well as a relaxed weekend or canal-route stop. Mild months favor waterfront walks and gardens. Local taxis are the simplest way to connect dispersed sights."
+  },
+  {
+    "id": "fayoum",
+    "name": "Fayoum",
+    "image": "assets/images/cities/fayoum.jpg",
+    "shortDescription": "An ancient oasis region of waterfalls, pottery villages, fossils, and fertile farmland.",
+    "history": "The Fayoum region flourished from pharaonic times and became especially prosperous during the Middle Kingdom and Greco-Roman periods. Archaeological sites, early portraits, and long-established farming communities reveal its deep history.",
+    "geography": "Fayoum is a natural depression southwest of Cairo, fed by a Nile channel known as Bahr Youssef. Lake Qarun, dunes, wetlands, and cultivated fields create a varied oasis landscape.",
+    "population": "Approximately 4.1 million residents in the governorate.",
+    "touristAttractions": ["Wadi El Rayan", "Wadi Al-Hitan", "Tunis Village"],
+    "famousPlaces": ["Wadi El Rayan", "Wadi Al-Hitan", "Tunis Village", "Lake Qarun"],
+    "tourismInformation": "A private car or organized tour is useful for the wide desert region. Autumn through spring is best for Wadi Al-Hitan and camping. Tunis Village is known for pottery workshops and guesthouses."
+  },
+  {
+    "id": "dakahlia", "name": "Dakahlia", "image": "assets/images/cities/dakahlia.jpg",
+    "shortDescription": "A fertile Delta governorate centered on Mansoura and the Damietta branch of the Nile.",
+    "history": "Dakahlia grew around old Delta settlements and trade routes. Mansoura entered Egyptian history during the Seventh Crusade and later developed into a major center of education, medicine, and commerce.",
+    "geography": "The governorate occupies densely cultivated land in the northeastern Nile Delta, crossed by canals and the Damietta branch.",
+    "population": "Approximately 7.1 million residents.",
+    "touristAttractions": ["Mansoura Nile promenade", "Lake Manzala", "Talkha waterfront"],
+    "famousPlaces": ["Dar Ibn Lockman", "Mansoura National Museum", "El-Sallab Mosque"],
+    "tourismInformation": "Mansoura is the best base. Spring and autumn suit riverside walks, while local transport connects the governorate's rural towns."
+  },
+  {
+    "id": "beheira", "name": "Beheira", "image": "assets/images/cities/beheira.jpg",
+    "shortDescription": "Western Delta landscapes, monastic heritage, and the historic Rosetta branch.",
+    "history": "Beheira has linked Alexandria, the Delta, and the desert for millennia. Rosetta preserves an important Ottoman-era townscape, while Wadi El Natrun has sustained Christian monastic communities since late antiquity.",
+    "geography": "It stretches from fertile western Delta fields to desert margins, with the Rosetta Nile branch and coastal lakes shaping its terrain.",
+    "population": "Approximately 6.9 million residents.",
+    "touristAttractions": ["Rosetta heritage houses", "Wadi El Natrun monasteries", "Edku Lake"],
+    "famousPlaces": ["Rashid Museum", "Monastery of Saint Macarius", "Qaitbay House"],
+    "tourismInformation": "Combine Rosetta's architecture with a separate guided monastery trip. Cooler months are most comfortable."
+  },
+  {
+    "id": "kafr-el-sheikh", "name": "Kafr El Sheikh", "image": "assets/images/cities/kafr-el-sheikh.jpg",
+    "shortDescription": "A northern Delta governorate of wetlands, farms, archaeology, and Mediterranean shore.",
+    "history": "The region includes ancient Buto, an important Predynastic and pharaonic center associated with Lower Egypt. Later settlements flourished through agriculture, fishing, and Delta trade.",
+    "geography": "Flat cultivated land reaches north to Lake Burullus and the Mediterranean, creating nationally important wetland habitats.",
+    "population": "Approximately 3.8 million residents.",
+    "touristAttractions": ["Lake Burullus", "Baltim coast", "Buto archaeological site"],
+    "famousPlaces": ["Tell El-Fara'in", "Burullus Protectorate", "Kafr El Sheikh Museum"],
+    "tourismInformation": "Birdwatching is strongest during migration seasons. A car is useful for wetlands and archaeological sites."
+  },
+  {
+    "id": "gharbia", "name": "Gharbia", "image": "assets/images/cities/gharbia.jpg",
+    "shortDescription": "The heart of the Delta, known for Tanta's spiritual heritage and active markets.",
+    "history": "Gharbia's central Delta location supported long-established agricultural communities. Tanta became famous for the mosque and annual celebrations of the Sufi figure Ahmad al-Badawi.",
+    "geography": "The governorate lies between the Rosetta and Damietta branches amid canals, cotton fields, orchards, and dense towns.",
+    "population": "Approximately 5.5 million residents.",
+    "touristAttractions": ["Tanta heritage center", "Delta countryside", "El Mahalla textile district"],
+    "famousPlaces": ["Al-Sayed Al-Badawi Mosque", "Tanta Museum", "Ali Bey El-Kebir Mosque"],
+    "tourismInformation": "Tanta is easily reached by rail. Dress respectfully at religious sites and expect large crowds during festivals."
+  },
+  {
+    "id": "monufia", "name": "Monufia", "image": "assets/images/cities/monufia.jpg",
+    "shortDescription": "Green Delta countryside, village traditions, and historic river towns.",
+    "history": "Monufia developed through Nile agriculture and regional trade. Menouf and Shebin El Kom served as administrative centers, while Quesna preserves archaeological traces of earlier settlement.",
+    "geography": "A compact southern Delta governorate of intensely cultivated fields, canals, and settlements between Nile branches.",
+    "population": "Approximately 4.7 million residents.",
+    "touristAttractions": ["Delta village landscapes", "Quesna archaeological area", "Rosetta branch"],
+    "famousPlaces": ["Denshawai Museum", "Quesna Necropolis", "Shebin El Kom waterfront"],
+    "tourismInformation": "Best explored as a cultural day trip with local transport or a driver; spring brings especially green scenery."
+  },
+  {
+    "id": "qalyubia", "name": "Qalyubia", "image": "assets/images/cities/qalyubia.jpg",
+    "shortDescription": "The meeting point of Greater Cairo, fertile Delta gardens, and ancient Heliopolis sites.",
+    "history": "The area includes parts of ancient Heliopolis and later became a productive agricultural zone supplying the capital. Qanater El Khayreya transformed irrigation in the nineteenth century.",
+    "geography": "Qalyubia sits at the southern apex of the Nile Delta where the river divides, blending metropolitan districts with farmland.",
+    "population": "Approximately 6.2 million residents.",
+    "touristAttractions": ["Qanater gardens", "Nile barrages", "Tell Atrib"],
+    "famousPlaces": ["Qanater El Khayreya", "Tell Atrib", "Mostorod heritage area"],
+    "tourismInformation": "The barrages and gardens make an easy Cairo day trip, especially in mild weather and on quieter weekdays."
+  },
+  {
+    "id": "sharqia", "name": "Sharqia", "image": "assets/images/cities/sharqia.jpg",
+    "shortDescription": "An eastern Delta gateway rich in ancient capitals, farmland, and horse traditions.",
+    "history": "Sharqia contains Tanis and Bubastis, major cities of ancient Egypt, and lay on routes toward Sinai and the Levant. Zagazig later became its modern administrative center.",
+    "geography": "Broad agricultural plains and canals cover the eastern Delta, transitioning toward Lake Manzala and desert approaches.",
+    "population": "Approximately 8.0 million residents.",
+    "touristAttractions": ["Tanis ruins", "Bubastis archaeological site", "Salhiya countryside"],
+    "famousPlaces": ["Tell Basta", "San El-Hagar", "Sharqia National Museum"],
+    "tourismInformation": "Archaeological areas are dispersed, so arrange a car and guide. Winter offers comfortable open-site exploration."
+  },
+  {
+    "id": "damietta", "name": "Damietta", "image": "assets/images/cities/damietta.jpg",
+    "shortDescription": "A Mediterranean and Nile governorate celebrated for furniture craft and Ras El Bar.",
+    "history": "Damietta was a strategic medieval port contested during the Crusades and remained a center of river and sea commerce. Its workshops made the region nationally famous for furniture.",
+    "geography": "The Damietta branch reaches the Mediterranean at Ras El Bar, where river, coast, lagoons, and fertile Delta land meet.",
+    "population": "Approximately 1.6 million residents.",
+    "touristAttractions": ["Ras El Bar", "Damietta Corniche", "Ezbet El Borg"],
+    "famousPlaces": ["Al-Lisan", "Amr Ibn Al-As Mosque", "Damietta furniture city"],
+    "tourismInformation": "Summer is lively at Ras El Bar; spring and autumn are calmer. Sample local seafood and sweets along the waterfront."
+  },
+  {
+    "id": "suez", "name": "Suez", "image": "assets/images/cities/suez.jpg",
+    "shortDescription": "A resilient canal city between the Gulf of Suez and the Eastern Desert.",
+    "history": "Ancient and modern canals crossed this region, but the 1869 Suez Canal defined the modern city. Suez endured major twentieth-century conflicts and became a symbol of civic resilience.",
+    "geography": "The governorate occupies the canal's southern entrance on the Gulf of Suez, backed by arid mountains and desert plains.",
+    "population": "Approximately 800,000 residents.",
+    "touristAttractions": ["Suez Canal entrance", "Ain Sokhna coast", "Ataqa mountains"],
+    "famousPlaces": ["Suez National Museum", "Port Tawfik", "Moses Springs"],
+    "tourismInformation": "Use Suez as a canal-history stop or gateway to Ain Sokhna. Winter and spring favor outdoor visits."
+  },
+  {
+    "id": "north-sinai", "name": "North Sinai", "image": "assets/images/cities/north-sinai.jpg",
+    "shortDescription": "Mediterranean beaches, desert routes, palms, and layered frontier history.",
+    "history": "North Sinai has long connected Egypt with the Levant through military, pilgrimage, and trade routes. El Arish grew around an oasis and fortress on this historic corridor.",
+    "geography": "Mediterranean dunes and Lake Bardawil line the north, while plateaus and wadis extend inland across the Sinai Peninsula.",
+    "population": "Approximately 500,000 residents.",
+    "touristAttractions": ["Lake Bardawil", "El Arish coast", "Sinai desert landscapes"],
+    "famousPlaces": ["El Arish Museum", "Zaranik Protectorate", "El Arish palm groves"],
+    "tourismInformation": "Check official travel guidance and local access conditions before planning, and use authorized local operators."
+  },
+  {
+    "id": "south-sinai", "name": "South Sinai", "image": "assets/images/cities/south-sinai.jpg",
+    "shortDescription": "Granite mountains, sacred heritage, Bedouin culture, and world-class Red Sea reefs.",
+    "history": "Southern Sinai's routes and mountains carry deep religious and cultural associations. Bedouin communities shaped its desert knowledge, while coastal towns became international tourism centers.",
+    "geography": "High granite massifs descend to the gulfs of Aqaba and Suez, creating dramatic wadis, beaches, and coral habitats.",
+    "population": "Approximately 120,000 residents.",
+    "touristAttractions": ["Ras Mohammed", "Saint Catherine mountains", "Dahab Blue Hole"],
+    "famousPlaces": ["Saint Catherine's Monastery", "Mount Sinai", "Colored Canyon"],
+    "tourismInformation": "Use licensed guides for mountain and desert routes. Respect protected reefs and prepare for sharp day-night temperature changes."
+  },
+  {
+    "id": "red-sea", "name": "Red Sea", "image": "assets/images/cities/red-sea.jpg",
+    "shortDescription": "An immense coastal governorate of coral reefs, desert mountains, and remote islands.",
+    "history": "Ancient desert roads linked Nile settlements to Red Sea ports and stone quarries. Modern tourism grew around Hurghada, Safaga, Quseir, and Marsa Alam.",
+    "geography": "A long narrow coast runs between the Red Sea and rugged Eastern Desert, with reefs, mangroves, islands, and wadis.",
+    "population": "Approximately 400,000 residents.",
+    "touristAttractions": ["Marsa Alam reefs", "Wadi El Gemal", "Giftun Islands"],
+    "famousPlaces": ["El Quseir Old Town", "Mons Claudianus", "Wadi El Gemal National Park"],
+    "tourismInformation": "Distances are large; choose one coastal base. Licensed dive and desert operators are essential for conservation and safety."
+  },
+  {
+    "id": "new-valley", "name": "New Valley", "image": "assets/images/cities/new-valley.jpg",
+    "shortDescription": "Egypt's vast Western Desert governorate, linking oases, dunes, and ancient caravan heritage.",
+    "history": "Kharga, Dakhla, and Farafra sustained communities along caravan routes from antiquity onward. Temples, Roman forts, and mud-brick towns survive across the oases.",
+    "geography": "Egypt's largest governorate by area spans immense desert plateaus and depressions fed by groundwater oases.",
+    "population": "Approximately 270,000 residents.",
+    "touristAttractions": ["White Desert", "Dakhla Oasis", "Kharga Oasis"],
+    "famousPlaces": ["Temple of Hibis", "Al Qasr village", "White Desert National Park"],
+    "tourismInformation": "Plan several days with a licensed desert operator, permits where required, ample water, and cool-season travel."
+  },
+  {
+    "id": "matrouh", "name": "Matrouh", "image": "assets/images/cities/matrouh.jpg",
+    "shortDescription": "A Mediterranean governorate of turquoise coves, desert coast, and the Siwa Oasis.",
+    "history": "The coast witnessed ancient Mediterranean exchange and decisive Second World War campaigns. Inland, Siwa preserved a distinctive Amazigh culture and the famed Oracle of Amun.",
+    "geography": "Matrouh stretches along Egypt's northwestern coast and deep into the Western Desert, encompassing limestone shores and remote oases.",
+    "population": "Approximately 550,000 residents.",
+    "touristAttractions": ["Siwa Oasis", "Cleopatra Beach", "El Alamein coast"],
+    "famousPlaces": ["Shali Fortress", "Temple of the Oracle", "El Alamein War Museum"],
+    "tourismInformation": "Coastal resorts peak in summer; Siwa is best from autumn to spring. Allow a dedicated multi-day oasis trip."
+  },
+  {
+    "id": "beni-suef", "name": "Beni Suef", "image": "assets/images/cities/beni-suef.jpg",
+    "shortDescription": "A Middle Egypt governorate joining Nile farmland with desert archaeology and caves.",
+    "history": "The region includes ancient Herakleopolis Magna and sites spanning pharaonic, Greco-Roman, Coptic, and Islamic periods. Nile agriculture remains central to local life.",
+    "geography": "A narrow cultivated Nile corridor is bordered by Eastern and Western Desert plateaus and limestone formations.",
+    "population": "Approximately 3.6 million residents.",
+    "touristAttractions": ["Meidum Pyramid", "Wadi Sannur Cave", "Nile countryside"],
+    "famousPlaces": ["Meidum Pyramid", "Ihnasya", "Wadi Sannur Protectorate"],
+    "tourismInformation": "A car is recommended for remote sites. Visit caves only through authorized arrangements and carry desert essentials."
+  },
+  {
+    "id": "minya", "name": "Minya", "image": "assets/images/cities/minya.jpg",
+    "shortDescription": "A Nile governorate with rock-cut tombs, Amarna heritage, and elegant river views.",
+    "history": "Minya preserves major Middle Kingdom tombs at Beni Hasan and Akhenaten's capital at Amarna. Later Coptic and Islamic communities added further layers to its heritage.",
+    "geography": "The Nile valley forms a green ribbon between limestone cliffs, agricultural villages, and desert archaeological zones.",
+    "population": "Approximately 6.3 million residents.",
+    "touristAttractions": ["Beni Hasan tombs", "Tell el-Amarna", "Tuna el-Gebel"],
+    "famousPlaces": ["Tuna el-Gebel", "Beni Hasan", "Monastery of the Virgin at Gabal al-Tayr"],
+    "tourismInformation": "Base in Minya city and arrange official transport or a guide for dispersed archaeological sites. Winter is ideal."
+  },
+  {
+    "id": "assiut", "name": "Assiut", "image": "assets/images/cities/assiut.jpg",
+    "shortDescription": "An Upper Egyptian center of scholarship, trade, monasteries, and dramatic limestone cliffs.",
+    "history": "Ancient Asyut was a strategic provincial capital and caravan hub. The region later became important to Coptic monastic life and remains a major Upper Egyptian university city.",
+    "geography": "Assiut occupies a broad Nile valley bordered by high desert escarpments, with agricultural land and routes toward western oases.",
+    "population": "Approximately 5.1 million residents.",
+    "touristAttractions": ["Meir tombs", "Assiut barrage", "Western Mountain monasteries"],
+    "famousPlaces": ["Al Muharraq Monastery", "Deir Durunka", "Assiut Museum"],
+    "tourismInformation": "Coordinate monastery and archaeological visits in advance. The cooler season is best for cliff-side sites."
+  },
+  {
+    "id": "sohag", "name": "Sohag", "image": "assets/images/cities/sohag.jpg",
+    "shortDescription": "A heritage-rich Upper Egyptian governorate with Abydos, temples, and early monasteries.",
+    "history": "Abydos was among ancient Egypt's most sacred cities and a center of Osiris worship. The region also preserves important Coptic monasteries and the Greco-Roman city of Athribis.",
+    "geography": "Fertile Nile floodplain and villages lie between desert edges containing major cemeteries, temples, and monastic landscapes.",
+    "population": "Approximately 5.7 million residents.",
+    "touristAttractions": ["Abydos", "Athribis", "White and Red Monasteries"],
+    "famousPlaces": ["Temple of Seti I", "Red Monastery", "Sohag National Museum"],
+    "tourismInformation": "Abydos deserves a half day with a knowledgeable guide. Start early and combine nearby sites thoughtfully."
+  },
+  {
+    "id": "qena", "name": "Qena", "image": "assets/images/cities/qena.jpg",
+    "shortDescription": "An Upper Egyptian governorate anchored by Dendera and historic routes to the Red Sea.",
+    "history": "Dendera's temple complex developed over many centuries and preserves exceptional Ptolemaic and Roman reliefs. Qift and Qus connected the Nile with ancient Red Sea trade roads.",
+    "geography": "The Nile bends through cultivated valley land beneath limestone cliffs, with wadis leading east toward the Red Sea.",
+    "population": "Approximately 3.8 million residents.",
+    "touristAttractions": ["Dendera Temple", "Qus heritage", "Nile villages"],
+    "famousPlaces": ["Temple of Hathor", "Qift archaeological area", "Sheikh Abd el-Rahim Mosque"],
+    "tourismInformation": "Dendera is accessible from Qena or Luxor. Visit early, carry water, and allow time for the temple's detailed reliefs."
+  }
+]
