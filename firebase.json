@@ -1,0 +1,31 @@
+{
+  "flutter": {
+    "platforms": {
+      "android": {
+        "default": {
+          "projectId": "avatareva001",
+          "appId": "1:963818392230:android:30dbf21d5fe609fc2b4267",
+          "fileOutput": "android/app/google-services.json"
+        }
+      },
+      "dart": {
+        "lib/firebase_options.dart": {
+          "projectId": "avatareva001",
+          "configurations": {
+            "android": "1:963818392230:android:30dbf21d5fe609fc2b4267",
+            "ios": "1:963818392230:ios:8c9710b13f06cc412b4267",
+            "macos": "1:963818392230:ios:8c9710b13f06cc412b4267",
+            "web": "1:963818392230:web:cee32af8342afec62b4267",
+            "windows": "1:963818392230:web:f23b24bd8b0d21ac2b4267"
+          }
+        }
+      }
+    }
+  },
+  "firestore": {
+    "rules": "firestore.rules"
+  },
+  "storage": {
+    "rules": "storage.rules"
+  }
+}

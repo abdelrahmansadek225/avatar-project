@@ -60,9 +60,10 @@ class _WelcomeScreenState extends State<WelcomeScreen>
                       'Plan a richer journey through Egypt with curated city guides, stories, and landmarks.',
                       textAlign: TextAlign.center,
                       style: Theme.of(context).textTheme.titleMedium?.copyWith(
-                        color: Theme.of(context).colorScheme.onSurfaceVariant,
-                        height: 1.45,
-                      ),
+                            color:
+                                Theme.of(context).colorScheme.onSurfaceVariant,
+                            height: 1.45,
+                          ),
                     ),
                     const SizedBox(height: 32),
                     ElevatedButton.icon(
@@ -79,11 +80,11 @@ class _WelcomeScreenState extends State<WelcomeScreen>
                       label: const Text('Create Account'),
                     ),
                     const SizedBox(height: 24),
-                    Wrap(
+                    const Wrap(
                       alignment: WrapAlignment.center,
                       spacing: 10,
                       runSpacing: 10,
-                      children: const [
+                      children: [
                         _FeatureChip(label: 'History'),
                         _FeatureChip(label: 'Geography'),
                         _FeatureChip(label: 'Landmarks'),

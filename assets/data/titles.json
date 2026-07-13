@@ -1,0 +1,62 @@
+﻿[
+    {
+        "id":  "novice-explorer",
+        "name":  "Novice Explorer",
+        "requirement":  "Visit 1 city"
+    },
+    {
+        "id":  "seasoned-explorer",
+        "name":  "Seasoned Explorer",
+        "requirement":  "Visit 10 cities"
+    },
+    {
+        "id":  "master-explorer",
+        "name":  "Master Explorer",
+        "requirement":  "Visit 27 cities"
+    },
+    {
+        "id":  "badge-collector",
+        "name":  "Badge Collector",
+        "requirement":  "Collect 10 badges"
+    },
+    {
+        "id":  "badge-master",
+        "name":  "Badge Master",
+        "requirement":  "Collect 50 badges"
+    },
+    {
+        "id":  "badge-legend",
+        "name":  "Badge Legend",
+        "requirement":  "Collect 100 badges"
+    },
+    {
+        "id":  "level-10",
+        "name":  "Level 10",
+        "requirement":  "Reach level 10"
+    },
+    {
+        "id":  "level-50",
+        "name":  "Level 50",
+        "requirement":  "Reach level 50"
+    },
+    {
+        "id":  "level-100",
+        "name":  "Level 100",
+        "requirement":  "Reach level 100"
+    },
+    {
+        "id":  "legendary-warrior",
+        "name":  "Legendary Warrior",
+        "requirement":  "Complete 1000 tasks"
+    },
+    {
+        "id":  "time-traveler",
+        "name":  "Time Traveler",
+        "requirement":  "Learn 50 historical facts"
+    },
+    {
+        "id":  "photography-master",
+        "name":  "Photography Master",
+        "requirement":  "Take 100 photos"
+    }
+]

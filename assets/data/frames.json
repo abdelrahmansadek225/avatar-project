@@ -1,0 +1,802 @@
+﻿[
+    {
+        "id":  "gold-1",
+        "name":  "Gold 1",
+        "description":  "Gold 1 profile frame",
+        "rarity":  "common",
+        "style":  "gold",
+        "color":  "#1adb40",
+        "unlockXP":  500,
+        "icon":  "frame"
+    },
+    {
+        "id":  "gold-2",
+        "name":  "Gold 2",
+        "description":  "Gold 2 profile frame",
+        "rarity":  "rare",
+        "style":  "gold",
+        "color":  "#921867",
+        "unlockXP":  1000,
+        "icon":  "frame"
+    },
+    {
+        "id":  "gold-3",
+        "name":  "Gold 3",
+        "description":  "Gold 3 profile frame",
+        "rarity":  "epic",
+        "style":  "gold",
+        "color":  "#827c6d",
+        "unlockXP":  1500,
+        "icon":  "frame"
+    },
+    {
+        "id":  "gold-4",
+        "name":  "Gold 4",
+        "description":  "Gold 4 profile frame",
+        "rarity":  "legendary",
+        "style":  "gold",
+        "color":  "#3df9dc",
+        "unlockXP":  2000,
+        "icon":  "frame"
+    },
+    {
+        "id":  "gold-5",
+        "name":  "Gold 5",
+        "description":  "Gold 5 profile frame",
+        "rarity":  "legendary",
+        "style":  "gold",
+        "color":  "#6718f4",
+        "unlockXP":  2500,
+        "icon":  "frame"
+    },
+    {
+        "id":  "silver-1",
+        "name":  "Silver 1",
+        "description":  "Silver 1 profile frame",
+        "rarity":  "common",
+        "style":  "silver",
+        "color":  "#6a7d91",
+        "unlockXP":  500,
+        "icon":  "frame"
+    },
+    {
+        "id":  "silver-2",
+        "name":  "Silver 2",
+        "description":  "Silver 2 profile frame",
+        "rarity":  "rare",
+        "style":  "silver",
+        "color":  "#e99d76",
+        "unlockXP":  1000,
+        "icon":  "frame"
+    },
+    {
+        "id":  "silver-3",
+        "name":  "Silver 3",
+        "description":  "Silver 3 profile frame",
+        "rarity":  "epic",
+        "style":  "silver",
+        "color":  "#7598cf",
+        "unlockXP":  1500,
+        "icon":  "frame"
+    },
+    {
+        "id":  "silver-4",
+        "name":  "Silver 4",
+        "description":  "Silver 4 profile frame",
+        "rarity":  "legendary",
+        "style":  "silver",
+        "color":  "#2648a7",
+        "unlockXP":  2000,
+        "icon":  "frame"
+    },
+    {
+        "id":  "silver-5",
+        "name":  "Silver 5",
+        "description":  "Silver 5 profile frame",
+        "rarity":  "legendary",
+        "style":  "silver",
+        "color":  "#d6a973",
+        "unlockXP":  2500,
+        "icon":  "frame"
+    },
+    {
+        "id":  "bronze-1",
+        "name":  "Bronze 1",
+        "description":  "Bronze 1 profile frame",
+        "rarity":  "common",
+        "style":  "bronze",
+        "color":  "#c0a500",
+        "unlockXP":  500,
+        "icon":  "frame"
+    },
+    {
+        "id":  "bronze-2",
+        "name":  "Bronze 2",
+        "description":  "Bronze 2 profile frame",
+        "rarity":  "rare",
+        "style":  "bronze",
+        "color":  "#3b3305",
+        "unlockXP":  1000,
+        "icon":  "frame"
+    },
+    {
+        "id":  "bronze-3",
+        "name":  "Bronze 3",
+        "description":  "Bronze 3 profile frame",
+        "rarity":  "epic",
+        "style":  "bronze",
+        "color":  "#e0fdbc",
+        "unlockXP":  1500,
+        "icon":  "frame"
+    },
+    {
+        "id":  "bronze-4",
+        "name":  "Bronze 4",
+        "description":  "Bronze 4 profile frame",
+        "rarity":  "legendary",
+        "style":  "bronze",
+        "color":  "#297021",
+        "unlockXP":  2000,
+        "icon":  "frame"
+    },
+    {
+        "id":  "bronze-5",
+        "name":  "Bronze 5",
+        "description":  "Bronze 5 profile frame",
+        "rarity":  "legendary",
+        "style":  "bronze",
+        "color":  "#91d16d",
+        "unlockXP":  2500,
+        "icon":  "frame"
+    },
+    {
+        "id":  "diamond-1",
+        "name":  "Diamond 1",
+        "description":  "Diamond 1 profile frame",
+        "rarity":  "common",
+        "style":  "diamond",
+        "color":  "#26eb63",
+        "unlockXP":  500,
+        "icon":  "frame"
+    },
+    {
+        "id":  "diamond-2",
+        "name":  "Diamond 2",
+        "description":  "Diamond 2 profile frame",
+        "rarity":  "rare",
+        "style":  "diamond",
+        "color":  "#a808d9",
+        "unlockXP":  1000,
+        "icon":  "frame"
+    },
+    {
+        "id":  "diamond-3",
+        "name":  "Diamond 3",
+        "description":  "Diamond 3 profile frame",
+        "rarity":  "epic",
+        "style":  "diamond",
+        "color":  "#7c95e2",
+        "unlockXP":  1500,
+        "icon":  "frame"
+    },
+    {
+        "id":  "diamond-4",
+        "name":  "Diamond 4",
+        "description":  "Diamond 4 profile frame",
+        "rarity":  "legendary",
+        "style":  "diamond",
+        "color":  "#0c6a8f",
+        "unlockXP":  2000,
+        "icon":  "frame"
+    },
+    {
+        "id":  "diamond-5",
+        "name":  "Diamond 5",
+        "description":  "Diamond 5 profile frame",
+        "rarity":  "legendary",
+        "style":  "diamond",
+        "color":  "#7ff0f5",
+        "unlockXP":  2500,
+        "icon":  "frame"
+    },
+    {
+        "id":  "emerald-1",
+        "name":  "Emerald 1",
+        "description":  "Emerald 1 profile frame",
+        "rarity":  "common",
+        "style":  "emerald",
+        "color":  "#c7b6e4",
+        "unlockXP":  500,
+        "icon":  "frame"
+    },
+    {
+        "id":  "emerald-2",
+        "name":  "Emerald 2",
+        "description":  "Emerald 2 profile frame",
+        "rarity":  "rare",
+        "style":  "emerald",
+        "color":  "#c07f4e",
+        "unlockXP":  1000,
+        "icon":  "frame"
+    },
+    {
+        "id":  "emerald-3",
+        "name":  "Emerald 3",
+        "description":  "Emerald 3 profile frame",
+        "rarity":  "epic",
+        "style":  "emerald",
+        "color":  "#fff02a",
+        "unlockXP":  1500,
+        "icon":  "frame"
+    },
+    {
+        "id":  "emerald-4",
+        "name":  "Emerald 4",
+        "description":  "Emerald 4 profile frame",
+        "rarity":  "legendary",
+        "style":  "emerald",
+        "color":  "#1a72a2",
+        "unlockXP":  2000,
+        "icon":  "frame"
+    },
+    {
+        "id":  "emerald-5",
+        "name":  "Emerald 5",
+        "description":  "Emerald 5 profile frame",
+        "rarity":  "legendary",
+        "style":  "emerald",
+        "color":  "#abb8dc",
+        "unlockXP":  2500,
+        "icon":  "frame"
+    },
+    {
+        "id":  "sapphire-1",
+        "name":  "Sapphire 1",
+        "description":  "Sapphire 1 profile frame",
+        "rarity":  "common",
+        "style":  "sapphire",
+        "color":  "#7ba3c7",
+        "unlockXP":  500,
+        "icon":  "frame"
+    },
+    {
+        "id":  "sapphire-2",
+        "name":  "Sapphire 2",
+        "description":  "Sapphire 2 profile frame",
+        "rarity":  "rare",
+        "style":  "sapphire",
+        "color":  "#2d8e65",
+        "unlockXP":  1000,
+        "icon":  "frame"
+    },
+    {
+        "id":  "sapphire-3",
+        "name":  "Sapphire 3",
+        "description":  "Sapphire 3 profile frame",
+        "rarity":  "epic",
+        "style":  "sapphire",
+        "color":  "#88770b",
+        "unlockXP":  1500,
+        "icon":  "frame"
+    },
+    {
+        "id":  "sapphire-4",
+        "name":  "Sapphire 4",
+        "description":  "Sapphire 4 profile frame",
+        "rarity":  "legendary",
+        "style":  "sapphire",
+        "color":  "#9e0968",
+        "unlockXP":  2000,
+        "icon":  "frame"
+    },
+    {
+        "id":  "sapphire-5",
+        "name":  "Sapphire 5",
+        "description":  "Sapphire 5 profile frame",
+        "rarity":  "legendary",
+        "style":  "sapphire",
+        "color":  "#065058",
+        "unlockXP":  2500,
+        "icon":  "frame"
+    },
+    {
+        "id":  "ruby-1",
+        "name":  "Ruby 1",
+        "description":  "Ruby 1 profile frame",
+        "rarity":  "common",
+        "style":  "ruby",
+        "color":  "#076262",
+        "unlockXP":  500,
+        "icon":  "frame"
+    },
+    {
+        "id":  "ruby-2",
+        "name":  "Ruby 2",
+        "description":  "Ruby 2 profile frame",
+        "rarity":  "rare",
+        "style":  "ruby",
+        "color":  "#8ed449",
+        "unlockXP":  1000,
+        "icon":  "frame"
+    },
+    {
+        "id":  "ruby-3",
+        "name":  "Ruby 3",
+        "description":  "Ruby 3 profile frame",
+        "rarity":  "epic",
+        "style":  "ruby",
+        "color":  "#7d7cef",
+        "unlockXP":  1500,
+        "icon":  "frame"
+    },
+    {
+        "id":  "ruby-4",
+        "name":  "Ruby 4",
+        "description":  "Ruby 4 profile frame",
+        "rarity":  "legendary",
+        "style":  "ruby",
+        "color":  "#34fc5a",
+        "unlockXP":  2000,
+        "icon":  "frame"
+    },
+    {
+        "id":  "ruby-5",
+        "name":  "Ruby 5",
+        "description":  "Ruby 5 profile frame",
+        "rarity":  "legendary",
+        "style":  "ruby",
+        "color":  "#15ab63",
+        "unlockXP":  2500,
+        "icon":  "frame"
+    },
+    {
+        "id":  "pearl-1",
+        "name":  "Pearl 1",
+        "description":  "Pearl 1 profile frame",
+        "rarity":  "common",
+        "style":  "pearl",
+        "color":  "#48ec77",
+        "unlockXP":  500,
+        "icon":  "frame"
+    },
+    {
+        "id":  "pearl-2",
+        "name":  "Pearl 2",
+        "description":  "Pearl 2 profile frame",
+        "rarity":  "rare",
+        "style":  "pearl",
+        "color":  "#9ff9d0",
+        "unlockXP":  1000,
+        "icon":  "frame"
+    },
+    {
+        "id":  "pearl-3",
+        "name":  "Pearl 3",
+        "description":  "Pearl 3 profile frame",
+        "rarity":  "epic",
+        "style":  "pearl",
+        "color":  "#cfcb98",
+        "unlockXP":  1500,
+        "icon":  "frame"
+    },
+    {
+        "id":  "pearl-4",
+        "name":  "Pearl 4",
+        "description":  "Pearl 4 profile frame",
+        "rarity":  "legendary",
+        "style":  "pearl",
+        "color":  "#fff922",
+        "unlockXP":  2000,
+        "icon":  "frame"
+    },
+    {
+        "id":  "pearl-5",
+        "name":  "Pearl 5",
+        "description":  "Pearl 5 profile frame",
+        "rarity":  "legendary",
+        "style":  "pearl",
+        "color":  "#0b88ca",
+        "unlockXP":  2500,
+        "icon":  "frame"
+    },
+    {
+        "id":  "crystal-1",
+        "name":  "Crystal 1",
+        "description":  "Crystal 1 profile frame",
+        "rarity":  "common",
+        "style":  "crystal",
+        "color":  "#663dd2",
+        "unlockXP":  500,
+        "icon":  "frame"
+    },
+    {
+        "id":  "crystal-2",
+        "name":  "Crystal 2",
+        "description":  "Crystal 2 profile frame",
+        "rarity":  "rare",
+        "style":  "crystal",
+        "color":  "#9b435e",
+        "unlockXP":  1000,
+        "icon":  "frame"
+    },
+    {
+        "id":  "crystal-3",
+        "name":  "Crystal 3",
+        "description":  "Crystal 3 profile frame",
+        "rarity":  "epic",
+        "style":  "crystal",
+        "color":  "#68ca56",
+        "unlockXP":  1500,
+        "icon":  "frame"
+    },
+    {
+        "id":  "crystal-4",
+        "name":  "Crystal 4",
+        "description":  "Crystal 4 profile frame",
+        "rarity":  "legendary",
+        "style":  "crystal",
+        "color":  "#537c5c",
+        "unlockXP":  2000,
+        "icon":  "frame"
+    },
+    {
+        "id":  "crystal-5",
+        "name":  "Crystal 5",
+        "description":  "Crystal 5 profile frame",
+        "rarity":  "legendary",
+        "style":  "crystal",
+        "color":  "#7e5e24",
+        "unlockXP":  2500,
+        "icon":  "frame"
+    },
+    {
+        "id":  "glass-1",
+        "name":  "Glass 1",
+        "description":  "Glass 1 profile frame",
+        "rarity":  "common",
+        "style":  "glass",
+        "color":  "#f69e31",
+        "unlockXP":  500,
+        "icon":  "frame"
+    },
+    {
+        "id":  "glass-2",
+        "name":  "Glass 2",
+        "description":  "Glass 2 profile frame",
+        "rarity":  "rare",
+        "style":  "glass",
+        "color":  "#adf845",
+        "unlockXP":  1000,
+        "icon":  "frame"
+    },
+    {
+        "id":  "glass-3",
+        "name":  "Glass 3",
+        "description":  "Glass 3 profile frame",
+        "rarity":  "epic",
+        "style":  "glass",
+        "color":  "#748f8a",
+        "unlockXP":  1500,
+        "icon":  "frame"
+    },
+    {
+        "id":  "glass-4",
+        "name":  "Glass 4",
+        "description":  "Glass 4 profile frame",
+        "rarity":  "legendary",
+        "style":  "glass",
+        "color":  "#1d4eb9",
+        "unlockXP":  2000,
+        "icon":  "frame"
+    },
+    {
+        "id":  "glass-5",
+        "name":  "Glass 5",
+        "description":  "Glass 5 profile frame",
+        "rarity":  "legendary",
+        "style":  "glass",
+        "color":  "#c126d8",
+        "unlockXP":  2500,
+        "icon":  "frame"
+    },
+    {
+        "id":  "wood-1",
+        "name":  "Wood 1",
+        "description":  "Wood 1 profile frame",
+        "rarity":  "common",
+        "style":  "wood",
+        "color":  "#265c88",
+        "unlockXP":  500,
+        "icon":  "frame"
+    },
+    {
+        "id":  "wood-2",
+        "name":  "Wood 2",
+        "description":  "Wood 2 profile frame",
+        "rarity":  "rare",
+        "style":  "wood",
+        "color":  "#a0e532",
+        "unlockXP":  1000,
+        "icon":  "frame"
+    },
+    {
+        "id":  "wood-3",
+        "name":  "Wood 3",
+        "description":  "Wood 3 profile frame",
+        "rarity":  "epic",
+        "style":  "wood",
+        "color":  "#1c11f0",
+        "unlockXP":  1500,
+        "icon":  "frame"
+    },
+    {
+        "id":  "wood-4",
+        "name":  "Wood 4",
+        "description":  "Wood 4 profile frame",
+        "rarity":  "legendary",
+        "style":  "wood",
+        "color":  "#347773",
+        "unlockXP":  2000,
+        "icon":  "frame"
+    },
+    {
+        "id":  "wood-5",
+        "name":  "Wood 5",
+        "description":  "Wood 5 profile frame",
+        "rarity":  "legendary",
+        "style":  "wood",
+        "color":  "#910d63",
+        "unlockXP":  2500,
+        "icon":  "frame"
+    },
+    {
+        "id":  "stone-1",
+        "name":  "Stone 1",
+        "description":  "Stone 1 profile frame",
+        "rarity":  "common",
+        "style":  "stone",
+        "color":  "#ec40ff",
+        "unlockXP":  500,
+        "icon":  "frame"
+    },
+    {
+        "id":  "stone-2",
+        "name":  "Stone 2",
+        "description":  "Stone 2 profile frame",
+        "rarity":  "rare",
+        "style":  "stone",
+        "color":  "#ec21fe",
+        "unlockXP":  1000,
+        "icon":  "frame"
+    },
+    {
+        "id":  "stone-3",
+        "name":  "Stone 3",
+        "description":  "Stone 3 profile frame",
+        "rarity":  "epic",
+        "style":  "stone",
+        "color":  "#b2326a",
+        "unlockXP":  1500,
+        "icon":  "frame"
+    },
+    {
+        "id":  "stone-4",
+        "name":  "Stone 4",
+        "description":  "Stone 4 profile frame",
+        "rarity":  "legendary",
+        "style":  "stone",
+        "color":  "#26678a",
+        "unlockXP":  2000,
+        "icon":  "frame"
+    },
+    {
+        "id":  "stone-5",
+        "name":  "Stone 5",
+        "description":  "Stone 5 profile frame",
+        "rarity":  "legendary",
+        "style":  "stone",
+        "color":  "#2c74c9",
+        "unlockXP":  2500,
+        "icon":  "frame"
+    },
+    {
+        "id":  "metal-1",
+        "name":  "Metal 1",
+        "description":  "Metal 1 profile frame",
+        "rarity":  "common",
+        "style":  "metal",
+        "color":  "#40d8b1",
+        "unlockXP":  500,
+        "icon":  "frame"
+    },
+    {
+        "id":  "metal-2",
+        "name":  "Metal 2",
+        "description":  "Metal 2 profile frame",
+        "rarity":  "rare",
+        "style":  "metal",
+        "color":  "#fde8e2",
+        "unlockXP":  1000,
+        "icon":  "frame"
+    },
+    {
+        "id":  "metal-3",
+        "name":  "Metal 3",
+        "description":  "Metal 3 profile frame",
+        "rarity":  "epic",
+        "style":  "metal",
+        "color":  "#6230ca",
+        "unlockXP":  1500,
+        "icon":  "frame"
+    },
+    {
+        "id":  "metal-4",
+        "name":  "Metal 4",
+        "description":  "Metal 4 profile frame",
+        "rarity":  "legendary",
+        "style":  "metal",
+        "color":  "#2cccd0",
+        "unlockXP":  2000,
+        "icon":  "frame"
+    },
+    {
+        "id":  "metal-5",
+        "name":  "Metal 5",
+        "description":  "Metal 5 profile frame",
+        "rarity":  "legendary",
+        "style":  "metal",
+        "color":  "#6d305f",
+        "unlockXP":  2500,
+        "icon":  "frame"
+    },
+    {
+        "id":  "neon-1",
+        "name":  "Neon 1",
+        "description":  "Neon 1 profile frame",
+        "rarity":  "common",
+        "style":  "neon",
+        "color":  "#fc4880",
+        "unlockXP":  500,
+        "icon":  "frame"
+    },
+    {
+        "id":  "neon-2",
+        "name":  "Neon 2",
+        "description":  "Neon 2 profile frame",
+        "rarity":  "rare",
+        "style":  "neon",
+        "color":  "#c1dab4",
+        "unlockXP":  1000,
+        "icon":  "frame"
+    },
+    {
+        "id":  "neon-3",
+        "name":  "Neon 3",
+        "description":  "Neon 3 profile frame",
+        "rarity":  "epic",
+        "style":  "neon",
+        "color":  "#fc1314",
+        "unlockXP":  1500,
+        "icon":  "frame"
+    },
+    {
+        "id":  "neon-4",
+        "name":  "Neon 4",
+        "description":  "Neon 4 profile frame",
+        "rarity":  "legendary",
+        "style":  "neon",
+        "color":  "#07b7be",
+        "unlockXP":  2000,
+        "icon":  "frame"
+    },
+    {
+        "id":  "neon-5",
+        "name":  "Neon 5",
+        "description":  "Neon 5 profile frame",
+        "rarity":  "legendary",
+        "style":  "neon",
+        "color":  "#eedaf6",
+        "unlockXP":  2500,
+        "icon":  "frame"
+    },
+    {
+        "id":  "holographic-1",
+        "name":  "Holographic 1",
+        "description":  "Holographic 1 profile frame",
+        "rarity":  "common",
+        "style":  "holographic",
+        "color":  "#c735a9",
+        "unlockXP":  500,
+        "icon":  "frame"
+    },
+    {
+        "id":  "holographic-2",
+        "name":  "Holographic 2",
+        "description":  "Holographic 2 profile frame",
+        "rarity":  "rare",
+        "style":  "holographic",
+        "color":  "#b71c3b",
+        "unlockXP":  1000,
+        "icon":  "frame"
+    },
+    {
+        "id":  "holographic-3",
+        "name":  "Holographic 3",
+        "description":  "Holographic 3 profile frame",
+        "rarity":  "epic",
+        "style":  "holographic",
+        "color":  "#3cf225",
+        "unlockXP":  1500,
+        "icon":  "frame"
+    },
+    {
+        "id":  "holographic-4",
+        "name":  "Holographic 4",
+        "description":  "Holographic 4 profile frame",
+        "rarity":  "legendary",
+        "style":  "holographic",
+        "color":  "#2c84da",
+        "unlockXP":  2000,
+        "icon":  "frame"
+    },
+    {
+        "id":  "holographic-5",
+        "name":  "Holographic 5",
+        "description":  "Holographic 5 profile frame",
+        "rarity":  "legendary",
+        "style":  "holographic",
+        "color":  "#a39f2a",
+        "unlockXP":  2500,
+        "icon":  "frame"
+    },
+    {
+        "id":  "gradient-1",
+        "name":  "Gradient 1",
+        "description":  "Gradient 1 profile frame",
+        "rarity":  "common",
+        "style":  "gradient",
+        "color":  "#024845",
+        "unlockXP":  500,
+        "icon":  "frame"
+    },
+    {
+        "id":  "gradient-2",
+        "name":  "Gradient 2",
+        "description":  "Gradient 2 profile frame",
+        "rarity":  "rare",
+        "style":  "gradient",
+        "color":  "#f3ebc6",
+        "unlockXP":  1000,
+        "icon":  "frame"
+    },
+    {
+        "id":  "gradient-3",
+        "name":  "Gradient 3",
+        "description":  "Gradient 3 profile frame",
+        "rarity":  "epic",
+        "style":  "gradient",
+        "color":  "#f10ac5",
+        "unlockXP":  1500,
+        "icon":  "frame"
+    },
+    {
+        "id":  "gradient-4",
+        "name":  "Gradient 4",
+        "description":  "Gradient 4 profile frame",
+        "rarity":  "legendary",
+        "style":  "gradient",
+        "color":  "#5e48b3",
+        "unlockXP":  2000,
+        "icon":  "frame"
+    },
+    {
+        "id":  "gradient-5",
+        "name":  "Gradient 5",
+        "description":  "Gradient 5 profile frame",
+        "rarity":  "legendary",
+        "style":  "gradient",
+        "color":  "#ffb7a8",
+        "unlockXP":  2500,
+        "icon":  "frame"
+    }
+]

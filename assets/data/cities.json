@@ -230,6 +230,16 @@
     "tourismInformation": "Use licensed guides for mountain and desert routes. Respect protected reefs and prepare for sharp day-night temperature changes."
   },
   {
+    "id": "dahab", "name": "Dahab", "image": "assets/images/cities/dahab.jpg",
+    "shortDescription": "A relaxed South Sinai town known for Blue Hole, Laguna Beach, coral reefs, and desert trips.",
+    "history": "Dahab grew from a Bedouin fishing settlement into a Red Sea destination for diving, windsurfing, mountain routes, and desert exploration.",
+    "geography": "Dahab sits on the Gulf of Aqaba in South Sinai, where narrow beaches and coral reefs meet rugged desert mountains.",
+    "population": "Approximately 15,000 residents.",
+    "touristAttractions": ["Blue Hole", "Laguna Beach", "Dahab desert"],
+    "famousPlaces": ["Blue Hole", "Laguna Beach", "Eel Garden", "Lighthouse Reef"],
+    "tourismInformation": "Use licensed dive centers and local guides. Spring and autumn are ideal for reef, beach, and desert activities."
+  },
+  {
     "id": "red-sea", "name": "Red Sea", "image": "assets/images/cities/red-sea.jpg",
     "shortDescription": "An immense coastal governorate of coral reefs, desert mountains, and remote islands.",
     "history": "Ancient desert roads linked Nile settlements to Red Sea ports and stone quarries. Modern tourism grew around Hurghada, Safaga, Quseir, and Marsa Alam.",

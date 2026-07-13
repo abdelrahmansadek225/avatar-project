@@ -1,0 +1,1352 @@
+﻿[
+    {
+        "id":  "explorer-1",
+        "name":  "Explorer 1",
+        "description":  "Complete Complete 1 tasks in explorer",
+        "rarity":  "rare",
+        "icon":  "badge",
+        "unlockCondition":  "Complete 1 tasks in explorer",
+        "category":  "explorer"
+    },
+    {
+        "id":  "explorer-2",
+        "name":  "Explorer 2",
+        "description":  "Complete Complete 2 tasks in explorer",
+        "rarity":  "common",
+        "icon":  "badge",
+        "unlockCondition":  "Complete 2 tasks in explorer",
+        "category":  "explorer"
+    },
+    {
+        "id":  "explorer-3",
+        "name":  "Explorer 3",
+        "description":  "Complete Complete 3 tasks in explorer",
+        "rarity":  "common",
+        "icon":  "badge",
+        "unlockCondition":  "Complete 3 tasks in explorer",
+        "category":  "explorer"
+    },
+    {
+        "id":  "explorer-4",
+        "name":  "Explorer 4",
+        "description":  "Complete Complete 4 tasks in explorer",
+        "rarity":  "rare",
+        "icon":  "badge",
+        "unlockCondition":  "Complete 4 tasks in explorer",
+        "category":  "explorer"
+    },
+    {
+        "id":  "explorer-5",
+        "name":  "Explorer 5",
+        "description":  "Complete Complete 5 tasks in explorer",
+        "rarity":  "legendary",
+        "icon":  "badge",
+        "unlockCondition":  "Complete 5 tasks in explorer",
+        "category":  "explorer"
+    },
+    {
+        "id":  "explorer-6",
+        "name":  "Explorer 6",
+        "description":  "Complete Complete 6 tasks in explorer",
+        "rarity":  "common",
+        "icon":  "badge",
+        "unlockCondition":  "Complete 6 tasks in explorer",
+        "category":  "explorer"
+    },
+    {
+        "id":  "explorer-7",
+        "name":  "Explorer 7",
+        "description":  "Complete Complete 7 tasks in explorer",
+        "rarity":  "common",
+        "icon":  "badge",
+        "unlockCondition":  "Complete 7 tasks in explorer",
+        "category":  "explorer"
+    },
+    {
+        "id":  "explorer-8",
+        "name":  "Explorer 8",
+        "description":  "Complete Complete 8 tasks in explorer",
+        "rarity":  "rare",
+        "icon":  "badge",
+        "unlockCondition":  "Complete 8 tasks in explorer",
+        "category":  "explorer"
+    },
+    {
+        "id":  "explorer-9",
+        "name":  "Explorer 9",
+        "description":  "Complete Complete 9 tasks in explorer",
+        "rarity":  "epic",
+        "icon":  "badge",
+        "unlockCondition":  "Complete 9 tasks in explorer",
+        "category":  "explorer"
+    },
+    {
+        "id":  "explorer-10",
+        "name":  "Explorer 10",
+        "description":  "Complete Complete 10 tasks in explorer",
+        "rarity":  "rare",
+        "icon":  "badge",
+        "unlockCondition":  "Complete 10 tasks in explorer",
+        "category":  "explorer"
+    },
+    {
+        "id":  "explorer-11",
+        "name":  "Explorer 11",
+        "description":  "Complete Complete 11 tasks in explorer",
+        "rarity":  "common",
+        "icon":  "badge",
+        "unlockCondition":  "Complete 11 tasks in explorer",
+        "category":  "explorer"
+    },
+    {
+        "id":  "explorer-12",
+        "name":  "Explorer 12",
+        "description":  "Complete Complete 12 tasks in explorer",
+        "rarity":  "common",
+        "icon":  "badge",
+        "unlockCondition":  "Complete 12 tasks in explorer",
+        "category":  "explorer"
+    },
+    {
+        "id":  "explorer-13",
+        "name":  "Explorer 13",
+        "description":  "Complete Complete 13 tasks in explorer",
+        "rarity":  "common",
+        "icon":  "badge",
+        "unlockCondition":  "Complete 13 tasks in explorer",
+        "category":  "explorer"
+    },
+    {
+        "id":  "explorer-14",
+        "name":  "Explorer 14",
+        "description":  "Complete Complete 14 tasks in explorer",
+        "rarity":  "rare",
+        "icon":  "badge",
+        "unlockCondition":  "Complete 14 tasks in explorer",
+        "category":  "explorer"
+    },
+    {
+        "id":  "explorer-15",
+        "name":  "Explorer 15",
+        "description":  "Complete Complete 15 tasks in explorer",
+        "rarity":  "epic",
+        "icon":  "badge",
+        "unlockCondition":  "Complete 15 tasks in explorer",
+        "category":  "explorer"
+    },
+    {
+        "id":  "explorer-16",
+        "name":  "Explorer 16",
+        "description":  "Complete Complete 16 tasks in explorer",
+        "rarity":  "common",
+        "icon":  "badge",
+        "unlockCondition":  "Complete 16 tasks in explorer",
+        "category":  "explorer"
+    },
+    {
+        "id":  "explorer-17",
+        "name":  "Explorer 17",
+        "description":  "Complete Complete 17 tasks in explorer",
+        "rarity":  "legendary",
+        "icon":  "badge",
+        "unlockCondition":  "Complete 17 tasks in explorer",
+        "category":  "explorer"
+    },
+    {
+        "id":  "explorer-18",
+        "name":  "Explorer 18",
+        "description":  "Complete Complete 18 tasks in explorer",
+        "rarity":  "legendary",
+        "icon":  "badge",
+        "unlockCondition":  "Complete 18 tasks in explorer",
+        "category":  "explorer"
+    },
+    {
+        "id":  "explorer-19",
+        "name":  "Explorer 19",
+        "description":  "Complete Complete 19 tasks in explorer",
+        "rarity":  "common",
+        "icon":  "badge",
+        "unlockCondition":  "Complete 19 tasks in explorer",
+        "category":  "explorer"
+    },
+    {
+        "id":  "explorer-20",
+        "name":  "Explorer 20",
+        "description":  "Complete Complete 20 tasks in explorer",
+        "rarity":  "rare",
+        "icon":  "badge",
+        "unlockCondition":  "Complete 20 tasks in explorer",
+        "category":  "explorer"
+    },
+    {
+        "id":  "photographer-1",
+        "name":  "Photographer 1",
+        "description":  "Complete Complete 1 tasks in photographer",
+        "rarity":  "common",
+        "icon":  "badge",
+        "unlockCondition":  "Complete 1 tasks in photographer",
+        "category":  "photographer"
+    },
+    {
+        "id":  "photographer-2",
+        "name":  "Photographer 2",
+        "description":  "Complete Complete 2 tasks in photographer",
+        "rarity":  "common",
+        "icon":  "badge",
+        "unlockCondition":  "Complete 2 tasks in photographer",
+        "category":  "photographer"
+    },
+    {
+        "id":  "photographer-3",
+        "name":  "Photographer 3",
+        "description":  "Complete Complete 3 tasks in photographer",
+        "rarity":  "common",
+        "icon":  "badge",
+        "unlockCondition":  "Complete 3 tasks in photographer",
+        "category":  "photographer"
+    },
+    {
+        "id":  "photographer-4",
+        "name":  "Photographer 4",
+        "description":  "Complete Complete 4 tasks in photographer",
+        "rarity":  "epic",
+        "icon":  "badge",
+        "unlockCondition":  "Complete 4 tasks in photographer",
+        "category":  "photographer"
+    },
+    {
+        "id":  "photographer-5",
+        "name":  "Photographer 5",
+        "description":  "Complete Complete 5 tasks in photographer",
+        "rarity":  "legendary",
+        "icon":  "badge",
+        "unlockCondition":  "Complete 5 tasks in photographer",
+        "category":  "photographer"
+    },
+    {
+        "id":  "photographer-6",
+        "name":  "Photographer 6",
+        "description":  "Complete Complete 6 tasks in photographer",
+        "rarity":  "common",
+        "icon":  "badge",
+        "unlockCondition":  "Complete 6 tasks in photographer",
+        "category":  "photographer"
+    },
+    {
+        "id":  "photographer-7",
+        "name":  "Photographer 7",
+        "description":  "Complete Complete 7 tasks in photographer",
+        "rarity":  "common",
+        "icon":  "badge",
+        "unlockCondition":  "Complete 7 tasks in photographer",
+        "category":  "photographer"
+    },
+    {
+        "id":  "photographer-8",
+        "name":  "Photographer 8",
+        "description":  "Complete Complete 8 tasks in photographer",
+        "rarity":  "common",
+        "icon":  "badge",
+        "unlockCondition":  "Complete 8 tasks in photographer",
+        "category":  "photographer"
+    },
+    {
+        "id":  "photographer-9",
+        "name":  "Photographer 9",
+        "description":  "Complete Complete 9 tasks in photographer",
+        "rarity":  "epic",
+        "icon":  "badge",
+        "unlockCondition":  "Complete 9 tasks in photographer",
+        "category":  "photographer"
+    },
+    {
+        "id":  "photographer-10",
+        "name":  "Photographer 10",
+        "description":  "Complete Complete 10 tasks in photographer",
+        "rarity":  "common",
+        "icon":  "badge",
+        "unlockCondition":  "Complete 10 tasks in photographer",
+        "category":  "photographer"
+    },
+    {
+        "id":  "photographer-11",
+        "name":  "Photographer 11",
+        "description":  "Complete Complete 11 tasks in photographer",
+        "rarity":  "common",
+        "icon":  "badge",
+        "unlockCondition":  "Complete 11 tasks in photographer",
+        "category":  "photographer"
+    },
+    {
+        "id":  "photographer-12",
+        "name":  "Photographer 12",
+        "description":  "Complete Complete 12 tasks in photographer",
+        "rarity":  "common",
+        "icon":  "badge",
+        "unlockCondition":  "Complete 12 tasks in photographer",
+        "category":  "photographer"
+    },
+    {
+        "id":  "photographer-13",
+        "name":  "Photographer 13",
+        "description":  "Complete Complete 13 tasks in photographer",
+        "rarity":  "epic",
+        "icon":  "badge",
+        "unlockCondition":  "Complete 13 tasks in photographer",
+        "category":  "photographer"
+    },
+    {
+        "id":  "photographer-14",
+        "name":  "Photographer 14",
+        "description":  "Complete Complete 14 tasks in photographer",
+        "rarity":  "common",
+        "icon":  "badge",
+        "unlockCondition":  "Complete 14 tasks in photographer",
+        "category":  "photographer"
+    },
+    {
+        "id":  "photographer-15",
+        "name":  "Photographer 15",
+        "description":  "Complete Complete 15 tasks in photographer",
+        "rarity":  "rare",
+        "icon":  "badge",
+        "unlockCondition":  "Complete 15 tasks in photographer",
+        "category":  "photographer"
+    },
+    {
+        "id":  "photographer-16",
+        "name":  "Photographer 16",
+        "description":  "Complete Complete 16 tasks in photographer",
+        "rarity":  "common",
+        "icon":  "badge",
+        "unlockCondition":  "Complete 16 tasks in photographer",
+        "category":  "photographer"
+    },
+    {
+        "id":  "photographer-17",
+        "name":  "Photographer 17",
+        "description":  "Complete Complete 17 tasks in photographer",
+        "rarity":  "rare",
+        "icon":  "badge",
+        "unlockCondition":  "Complete 17 tasks in photographer",
+        "category":  "photographer"
+    },
+    {
+        "id":  "photographer-18",
+        "name":  "Photographer 18",
+        "description":  "Complete Complete 18 tasks in photographer",
+        "rarity":  "common",
+        "icon":  "badge",
+        "unlockCondition":  "Complete 18 tasks in photographer",
+        "category":  "photographer"
+    },
+    {
+        "id":  "photographer-19",
+        "name":  "Photographer 19",
+        "description":  "Complete Complete 19 tasks in photographer",
+        "rarity":  "common",
+        "icon":  "badge",
+        "unlockCondition":  "Complete 19 tasks in photographer",
+        "category":  "photographer"
+    },
+    {
+        "id":  "photographer-20",
+        "name":  "Photographer 20",
+        "description":  "Complete Complete 20 tasks in photographer",
+        "rarity":  "common",
+        "icon":  "badge",
+        "unlockCondition":  "Complete 20 tasks in photographer",
+        "category":  "photographer"
+    },
+    {
+        "id":  "historian-1",
+        "name":  "Historian 1",
+        "description":  "Complete Complete 1 tasks in historian",
+        "rarity":  "common",
+        "icon":  "badge",
+        "unlockCondition":  "Complete 1 tasks in historian",
+        "category":  "historian"
+    },
+    {
+        "id":  "historian-2",
+        "name":  "Historian 2",
+        "description":  "Complete Complete 2 tasks in historian",
+        "rarity":  "epic",
+        "icon":  "badge",
+        "unlockCondition":  "Complete 2 tasks in historian",
+        "category":  "historian"
+    },
+    {
+        "id":  "historian-3",
+        "name":  "Historian 3",
+        "description":  "Complete Complete 3 tasks in historian",
+        "rarity":  "rare",
+        "icon":  "badge",
+        "unlockCondition":  "Complete 3 tasks in historian",
+        "category":  "historian"
+    },
+    {
+        "id":  "historian-4",
+        "name":  "Historian 4",
+        "description":  "Complete Complete 4 tasks in historian",
+        "rarity":  "common",
+        "icon":  "badge",
+        "unlockCondition":  "Complete 4 tasks in historian",
+        "category":  "historian"
+    },
+    {
+        "id":  "historian-5",
+        "name":  "Historian 5",
+        "description":  "Complete Complete 5 tasks in historian",
+        "rarity":  "common",
+        "icon":  "badge",
+        "unlockCondition":  "Complete 5 tasks in historian",
+        "category":  "historian"
+    },
+    {
+        "id":  "historian-6",
+        "name":  "Historian 6",
+        "description":  "Complete Complete 6 tasks in historian",
+        "rarity":  "rare",
+        "icon":  "badge",
+        "unlockCondition":  "Complete 6 tasks in historian",
+        "category":  "historian"
+    },
+    {
+        "id":  "historian-7",
+        "name":  "Historian 7",
+        "description":  "Complete Complete 7 tasks in historian",
+        "rarity":  "epic",
+        "icon":  "badge",
+        "unlockCondition":  "Complete 7 tasks in historian",
+        "category":  "historian"
+    },
+    {
+        "id":  "historian-8",
+        "name":  "Historian 8",
+        "description":  "Complete Complete 8 tasks in historian",
+        "rarity":  "common",
+        "icon":  "badge",
+        "unlockCondition":  "Complete 8 tasks in historian",
+        "category":  "historian"
+    },
+    {
+        "id":  "historian-9",
+        "name":  "Historian 9",
+        "description":  "Complete Complete 9 tasks in historian",
+        "rarity":  "common",
+        "icon":  "badge",
+        "unlockCondition":  "Complete 9 tasks in historian",
+        "category":  "historian"
+    },
+    {
+        "id":  "historian-10",
+        "name":  "Historian 10",
+        "description":  "Complete Complete 10 tasks in historian",
+        "rarity":  "common",
+        "icon":  "badge",
+        "unlockCondition":  "Complete 10 tasks in historian",
+        "category":  "historian"
+    },
+    {
+        "id":  "historian-11",
+        "name":  "Historian 11",
+        "description":  "Complete Complete 11 tasks in historian",
+        "rarity":  "rare",
+        "icon":  "badge",
+        "unlockCondition":  "Complete 11 tasks in historian",
+        "category":  "historian"
+    },
+    {
+        "id":  "historian-12",
+        "name":  "Historian 12",
+        "description":  "Complete Complete 12 tasks in historian",
+        "rarity":  "rare",
+        "icon":  "badge",
+        "unlockCondition":  "Complete 12 tasks in historian",
+        "category":  "historian"
+    },
+    {
+        "id":  "historian-13",
+        "name":  "Historian 13",
+        "description":  "Complete Complete 13 tasks in historian",
+        "rarity":  "common",
+        "icon":  "badge",
+        "unlockCondition":  "Complete 13 tasks in historian",
+        "category":  "historian"
+    },
+    {
+        "id":  "historian-14",
+        "name":  "Historian 14",
+        "description":  "Complete Complete 14 tasks in historian",
+        "rarity":  "common",
+        "icon":  "badge",
+        "unlockCondition":  "Complete 14 tasks in historian",
+        "category":  "historian"
+    },
+    {
+        "id":  "historian-15",
+        "name":  "Historian 15",
+        "description":  "Complete Complete 15 tasks in historian",
+        "rarity":  "common",
+        "icon":  "badge",
+        "unlockCondition":  "Complete 15 tasks in historian",
+        "category":  "historian"
+    },
+    {
+        "id":  "historian-16",
+        "name":  "Historian 16",
+        "description":  "Complete Complete 16 tasks in historian",
+        "rarity":  "common",
+        "icon":  "badge",
+        "unlockCondition":  "Complete 16 tasks in historian",
+        "category":  "historian"
+    },
+    {
+        "id":  "historian-17",
+        "name":  "Historian 17",
+        "description":  "Complete Complete 17 tasks in historian",
+        "rarity":  "common",
+        "icon":  "badge",
+        "unlockCondition":  "Complete 17 tasks in historian",
+        "category":  "historian"
+    },
+    {
+        "id":  "historian-18",
+        "name":  "Historian 18",
+        "description":  "Complete Complete 18 tasks in historian",
+        "rarity":  "epic",
+        "icon":  "badge",
+        "unlockCondition":  "Complete 18 tasks in historian",
+        "category":  "historian"
+    },
+    {
+        "id":  "historian-19",
+        "name":  "Historian 19",
+        "description":  "Complete Complete 19 tasks in historian",
+        "rarity":  "epic",
+        "icon":  "badge",
+        "unlockCondition":  "Complete 19 tasks in historian",
+        "category":  "historian"
+    },
+    {
+        "id":  "historian-20",
+        "name":  "Historian 20",
+        "description":  "Complete Complete 20 tasks in historian",
+        "rarity":  "common",
+        "icon":  "badge",
+        "unlockCondition":  "Complete 20 tasks in historian",
+        "category":  "historian"
+    },
+    {
+        "id":  "collector-1",
+        "name":  "Collector 1",
+        "description":  "Complete Complete 1 tasks in collector",
+        "rarity":  "rare",
+        "icon":  "badge",
+        "unlockCondition":  "Complete 1 tasks in collector",
+        "category":  "collector"
+    },
+    {
+        "id":  "collector-2",
+        "name":  "Collector 2",
+        "description":  "Complete Complete 2 tasks in collector",
+        "rarity":  "epic",
+        "icon":  "badge",
+        "unlockCondition":  "Complete 2 tasks in collector",
+        "category":  "collector"
+    },
+    {
+        "id":  "collector-3",
+        "name":  "Collector 3",
+        "description":  "Complete Complete 3 tasks in collector",
+        "rarity":  "common",
+        "icon":  "badge",
+        "unlockCondition":  "Complete 3 tasks in collector",
+        "category":  "collector"
+    },
+    {
+        "id":  "collector-4",
+        "name":  "Collector 4",
+        "description":  "Complete Complete 4 tasks in collector",
+        "rarity":  "epic",
+        "icon":  "badge",
+        "unlockCondition":  "Complete 4 tasks in collector",
+        "category":  "collector"
+    },
+    {
+        "id":  "collector-5",
+        "name":  "Collector 5",
+        "description":  "Complete Complete 5 tasks in collector",
+        "rarity":  "common",
+        "icon":  "badge",
+        "unlockCondition":  "Complete 5 tasks in collector",
+        "category":  "collector"
+    },
+    {
+        "id":  "collector-6",
+        "name":  "Collector 6",
+        "description":  "Complete Complete 6 tasks in collector",
+        "rarity":  "common",
+        "icon":  "badge",
+        "unlockCondition":  "Complete 6 tasks in collector",
+        "category":  "collector"
+    },
+    {
+        "id":  "collector-7",
+        "name":  "Collector 7",
+        "description":  "Complete Complete 7 tasks in collector",
+        "rarity":  "epic",
+        "icon":  "badge",
+        "unlockCondition":  "Complete 7 tasks in collector",
+        "category":  "collector"
+    },
+    {
+        "id":  "collector-8",
+        "name":  "Collector 8",
+        "description":  "Complete Complete 8 tasks in collector",
+        "rarity":  "common",
+        "icon":  "badge",
+        "unlockCondition":  "Complete 8 tasks in collector",
+        "category":  "collector"
+    },
+    {
+        "id":  "collector-9",
+        "name":  "Collector 9",
+        "description":  "Complete Complete 9 tasks in collector",
+        "rarity":  "common",
+        "icon":  "badge",
+        "unlockCondition":  "Complete 9 tasks in collector",
+        "category":  "collector"
+    },
+    {
+        "id":  "collector-10",
+        "name":  "Collector 10",
+        "description":  "Complete Complete 10 tasks in collector",
+        "rarity":  "common",
+        "icon":  "badge",
+        "unlockCondition":  "Complete 10 tasks in collector",
+        "category":  "collector"
+    },
+    {
+        "id":  "collector-11",
+        "name":  "Collector 11",
+        "description":  "Complete Complete 11 tasks in collector",
+        "rarity":  "rare",
+        "icon":  "badge",
+        "unlockCondition":  "Complete 11 tasks in collector",
+        "category":  "collector"
+    },
+    {
+        "id":  "collector-12",
+        "name":  "Collector 12",
+        "description":  "Complete Complete 12 tasks in collector",
+        "rarity":  "common",
+        "icon":  "badge",
+        "unlockCondition":  "Complete 12 tasks in collector",
+        "category":  "collector"
+    },
+    {
+        "id":  "collector-13",
+        "name":  "Collector 13",
+        "description":  "Complete Complete 13 tasks in collector",
+        "rarity":  "common",
+        "icon":  "badge",
+        "unlockCondition":  "Complete 13 tasks in collector",
+        "category":  "collector"
+    },
+    {
+        "id":  "collector-14",
+        "name":  "Collector 14",
+        "description":  "Complete Complete 14 tasks in collector",
+        "rarity":  "common",
+        "icon":  "badge",
+        "unlockCondition":  "Complete 14 tasks in collector",
+        "category":  "collector"
+    },
+    {
+        "id":  "collector-15",
+        "name":  "Collector 15",
+        "description":  "Complete Complete 15 tasks in collector",
+        "rarity":  "rare",
+        "icon":  "badge",
+        "unlockCondition":  "Complete 15 tasks in collector",
+        "category":  "collector"
+    },
+    {
+        "id":  "collector-16",
+        "name":  "Collector 16",
+        "description":  "Complete Complete 16 tasks in collector",
+        "rarity":  "rare",
+        "icon":  "badge",
+        "unlockCondition":  "Complete 16 tasks in collector",
+        "category":  "collector"
+    },
+    {
+        "id":  "collector-17",
+        "name":  "Collector 17",
+        "description":  "Complete Complete 17 tasks in collector",
+        "rarity":  "rare",
+        "icon":  "badge",
+        "unlockCondition":  "Complete 17 tasks in collector",
+        "category":  "collector"
+    },
+    {
+        "id":  "collector-18",
+        "name":  "Collector 18",
+        "description":  "Complete Complete 18 tasks in collector",
+        "rarity":  "common",
+        "icon":  "badge",
+        "unlockCondition":  "Complete 18 tasks in collector",
+        "category":  "collector"
+    },
+    {
+        "id":  "collector-19",
+        "name":  "Collector 19",
+        "description":  "Complete Complete 19 tasks in collector",
+        "rarity":  "common",
+        "icon":  "badge",
+        "unlockCondition":  "Complete 19 tasks in collector",
+        "category":  "collector"
+    },
+    {
+        "id":  "collector-20",
+        "name":  "Collector 20",
+        "description":  "Complete Complete 20 tasks in collector",
+        "rarity":  "common",
+        "icon":  "badge",
+        "unlockCondition":  "Complete 20 tasks in collector",
+        "category":  "collector"
+    },
+    {
+        "id":  "achiever-1",
+        "name":  "Achiever 1",
+        "description":  "Complete Complete 1 tasks in achiever",
+        "rarity":  "rare",
+        "icon":  "badge",
+        "unlockCondition":  "Complete 1 tasks in achiever",
+        "category":  "achiever"
+    },
+    {
+        "id":  "achiever-2",
+        "name":  "Achiever 2",
+        "description":  "Complete Complete 2 tasks in achiever",
+        "rarity":  "rare",
+        "icon":  "badge",
+        "unlockCondition":  "Complete 2 tasks in achiever",
+        "category":  "achiever"
+    },
+    {
+        "id":  "achiever-3",
+        "name":  "Achiever 3",
+        "description":  "Complete Complete 3 tasks in achiever",
+        "rarity":  "rare",
+        "icon":  "badge",
+        "unlockCondition":  "Complete 3 tasks in achiever",
+        "category":  "achiever"
+    },
+    {
+        "id":  "achiever-4",
+        "name":  "Achiever 4",
+        "description":  "Complete Complete 4 tasks in achiever",
+        "rarity":  "rare",
+        "icon":  "badge",
+        "unlockCondition":  "Complete 4 tasks in achiever",
+        "category":  "achiever"
+    },
+    {
+        "id":  "achiever-5",
+        "name":  "Achiever 5",
+        "description":  "Complete Complete 5 tasks in achiever",
+        "rarity":  "common",
+        "icon":  "badge",
+        "unlockCondition":  "Complete 5 tasks in achiever",
+        "category":  "achiever"
+    },
+    {
+        "id":  "achiever-6",
+        "name":  "Achiever 6",
+        "description":  "Complete Complete 6 tasks in achiever",
+        "rarity":  "common",
+        "icon":  "badge",
+        "unlockCondition":  "Complete 6 tasks in achiever",
+        "category":  "achiever"
+    },
+    {
+        "id":  "achiever-7",
+        "name":  "Achiever 7",
+        "description":  "Complete Complete 7 tasks in achiever",
+        "rarity":  "rare",
+        "icon":  "badge",
+        "unlockCondition":  "Complete 7 tasks in achiever",
+        "category":  "achiever"
+    },
+    {
+        "id":  "achiever-8",
+        "name":  "Achiever 8",
+        "description":  "Complete Complete 8 tasks in achiever",
+        "rarity":  "rare",
+        "icon":  "badge",
+        "unlockCondition":  "Complete 8 tasks in achiever",
+        "category":  "achiever"
+    },
+    {
+        "id":  "achiever-9",
+        "name":  "Achiever 9",
+        "description":  "Complete Complete 9 tasks in achiever",
+        "rarity":  "common",
+        "icon":  "badge",
+        "unlockCondition":  "Complete 9 tasks in achiever",
+        "category":  "achiever"
+    },
+    {
+        "id":  "achiever-10",
+        "name":  "Achiever 10",
+        "description":  "Complete Complete 10 tasks in achiever",
+        "rarity":  "epic",
+        "icon":  "badge",
+        "unlockCondition":  "Complete 10 tasks in achiever",
+        "category":  "achiever"
+    },
+    {
+        "id":  "achiever-11",
+        "name":  "Achiever 11",
+        "description":  "Complete Complete 11 tasks in achiever",
+        "rarity":  "epic",
+        "icon":  "badge",
+        "unlockCondition":  "Complete 11 tasks in achiever",
+        "category":  "achiever"
+    },
+    {
+        "id":  "achiever-12",
+        "name":  "Achiever 12",
+        "description":  "Complete Complete 12 tasks in achiever",
+        "rarity":  "epic",
+        "icon":  "badge",
+        "unlockCondition":  "Complete 12 tasks in achiever",
+        "category":  "achiever"
+    },
+    {
+        "id":  "achiever-13",
+        "name":  "Achiever 13",
+        "description":  "Complete Complete 13 tasks in achiever",
+        "rarity":  "common",
+        "icon":  "badge",
+        "unlockCondition":  "Complete 13 tasks in achiever",
+        "category":  "achiever"
+    },
+    {
+        "id":  "achiever-14",
+        "name":  "Achiever 14",
+        "description":  "Complete Complete 14 tasks in achiever",
+        "rarity":  "rare",
+        "icon":  "badge",
+        "unlockCondition":  "Complete 14 tasks in achiever",
+        "category":  "achiever"
+    },
+    {
+        "id":  "achiever-15",
+        "name":  "Achiever 15",
+        "description":  "Complete Complete 15 tasks in achiever",
+        "rarity":  "epic",
+        "icon":  "badge",
+        "unlockCondition":  "Complete 15 tasks in achiever",
+        "category":  "achiever"
+    },
+    {
+        "id":  "achiever-16",
+        "name":  "Achiever 16",
+        "description":  "Complete Complete 16 tasks in achiever",
+        "rarity":  "rare",
+        "icon":  "badge",
+        "unlockCondition":  "Complete 16 tasks in achiever",
+        "category":  "achiever"
+    },
+    {
+        "id":  "achiever-17",
+        "name":  "Achiever 17",
+        "description":  "Complete Complete 17 tasks in achiever",
+        "rarity":  "rare",
+        "icon":  "badge",
+        "unlockCondition":  "Complete 17 tasks in achiever",
+        "category":  "achiever"
+    },
+    {
+        "id":  "achiever-18",
+        "name":  "Achiever 18",
+        "description":  "Complete Complete 18 tasks in achiever",
+        "rarity":  "common",
+        "icon":  "badge",
+        "unlockCondition":  "Complete 18 tasks in achiever",
+        "category":  "achiever"
+    },
+    {
+        "id":  "achiever-19",
+        "name":  "Achiever 19",
+        "description":  "Complete Complete 19 tasks in achiever",
+        "rarity":  "common",
+        "icon":  "badge",
+        "unlockCondition":  "Complete 19 tasks in achiever",
+        "category":  "achiever"
+    },
+    {
+        "id":  "achiever-20",
+        "name":  "Achiever 20",
+        "description":  "Complete Complete 20 tasks in achiever",
+        "rarity":  "common",
+        "icon":  "badge",
+        "unlockCondition":  "Complete 20 tasks in achiever",
+        "category":  "achiever"
+    },
+    {
+        "id":  "social-1",
+        "name":  "Social 1",
+        "description":  "Complete Complete 1 tasks in social",
+        "rarity":  "common",
+        "icon":  "badge",
+        "unlockCondition":  "Complete 1 tasks in social",
+        "category":  "social"
+    },
+    {
+        "id":  "social-2",
+        "name":  "Social 2",
+        "description":  "Complete Complete 2 tasks in social",
+        "rarity":  "common",
+        "icon":  "badge",
+        "unlockCondition":  "Complete 2 tasks in social",
+        "category":  "social"
+    },
+    {
+        "id":  "social-3",
+        "name":  "Social 3",
+        "description":  "Complete Complete 3 tasks in social",
+        "rarity":  "legendary",
+        "icon":  "badge",
+        "unlockCondition":  "Complete 3 tasks in social",
+        "category":  "social"
+    },
+    {
+        "id":  "social-4",
+        "name":  "Social 4",
+        "description":  "Complete Complete 4 tasks in social",
+        "rarity":  "rare",
+        "icon":  "badge",
+        "unlockCondition":  "Complete 4 tasks in social",
+        "category":  "social"
+    },
+    {
+        "id":  "social-5",
+        "name":  "Social 5",
+        "description":  "Complete Complete 5 tasks in social",
+        "rarity":  "epic",
+        "icon":  "badge",
+        "unlockCondition":  "Complete 5 tasks in social",
+        "category":  "social"
+    },
+    {
+        "id":  "social-6",
+        "name":  "Social 6",
+        "description":  "Complete Complete 6 tasks in social",
+        "rarity":  "common",
+        "icon":  "badge",
+        "unlockCondition":  "Complete 6 tasks in social",
+        "category":  "social"
+    },
+    {
+        "id":  "social-7",
+        "name":  "Social 7",
+        "description":  "Complete Complete 7 tasks in social",
+        "rarity":  "common",
+        "icon":  "badge",
+        "unlockCondition":  "Complete 7 tasks in social",
+        "category":  "social"
+    },
+    {
+        "id":  "social-8",
+        "name":  "Social 8",
+        "description":  "Complete Complete 8 tasks in social",
+        "rarity":  "rare",
+        "icon":  "badge",
+        "unlockCondition":  "Complete 8 tasks in social",
+        "category":  "social"
+    },
+    {
+        "id":  "social-9",
+        "name":  "Social 9",
+        "description":  "Complete Complete 9 tasks in social",
+        "rarity":  "common",
+        "icon":  "badge",
+        "unlockCondition":  "Complete 9 tasks in social",
+        "category":  "social"
+    },
+    {
+        "id":  "social-10",
+        "name":  "Social 10",
+        "description":  "Complete Complete 10 tasks in social",
+        "rarity":  "common",
+        "icon":  "badge",
+        "unlockCondition":  "Complete 10 tasks in social",
+        "category":  "social"
+    },
+    {
+        "id":  "social-11",
+        "name":  "Social 11",
+        "description":  "Complete Complete 11 tasks in social",
+        "rarity":  "rare",
+        "icon":  "badge",
+        "unlockCondition":  "Complete 11 tasks in social",
+        "category":  "social"
+    },
+    {
+        "id":  "social-12",
+        "name":  "Social 12",
+        "description":  "Complete Complete 12 tasks in social",
+        "rarity":  "common",
+        "icon":  "badge",
+        "unlockCondition":  "Complete 12 tasks in social",
+        "category":  "social"
+    },
+    {
+        "id":  "social-13",
+        "name":  "Social 13",
+        "description":  "Complete Complete 13 tasks in social",
+        "rarity":  "epic",
+        "icon":  "badge",
+        "unlockCondition":  "Complete 13 tasks in social",
+        "category":  "social"
+    },
+    {
+        "id":  "social-14",
+        "name":  "Social 14",
+        "description":  "Complete Complete 14 tasks in social",
+        "rarity":  "common",
+        "icon":  "badge",
+        "unlockCondition":  "Complete 14 tasks in social",
+        "category":  "social"
+    },
+    {
+        "id":  "social-15",
+        "name":  "Social 15",
+        "description":  "Complete Complete 15 tasks in social",
+        "rarity":  "rare",
+        "icon":  "badge",
+        "unlockCondition":  "Complete 15 tasks in social",
+        "category":  "social"
+    },
+    {
+        "id":  "social-16",
+        "name":  "Social 16",
+        "description":  "Complete Complete 16 tasks in social",
+        "rarity":  "epic",
+        "icon":  "badge",
+        "unlockCondition":  "Complete 16 tasks in social",
+        "category":  "social"
+    },
+    {
+        "id":  "social-17",
+        "name":  "Social 17",
+        "description":  "Complete Complete 17 tasks in social",
+        "rarity":  "common",
+        "icon":  "badge",
+        "unlockCondition":  "Complete 17 tasks in social",
+        "category":  "social"
+    },
+    {
+        "id":  "social-18",
+        "name":  "Social 18",
+        "description":  "Complete Complete 18 tasks in social",
+        "rarity":  "epic",
+        "icon":  "badge",
+        "unlockCondition":  "Complete 18 tasks in social",
+        "category":  "social"
+    },
+    {
+        "id":  "social-19",
+        "name":  "Social 19",
+        "description":  "Complete Complete 19 tasks in social",
+        "rarity":  "rare",
+        "icon":  "badge",
+        "unlockCondition":  "Complete 19 tasks in social",
+        "category":  "social"
+    },
+    {
+        "id":  "social-20",
+        "name":  "Social 20",
+        "description":  "Complete Complete 20 tasks in social",
+        "rarity":  "common",
+        "icon":  "badge",
+        "unlockCondition":  "Complete 20 tasks in social",
+        "category":  "social"
+    },
+    {
+        "id":  "master-1",
+        "name":  "Master 1",
+        "description":  "Complete Complete 1 tasks in master",
+        "rarity":  "common",
+        "icon":  "badge",
+        "unlockCondition":  "Complete 1 tasks in master",
+        "category":  "master"
+    },
+    {
+        "id":  "master-2",
+        "name":  "Master 2",
+        "description":  "Complete Complete 2 tasks in master",
+        "rarity":  "common",
+        "icon":  "badge",
+        "unlockCondition":  "Complete 2 tasks in master",
+        "category":  "master"
+    },
+    {
+        "id":  "master-3",
+        "name":  "Master 3",
+        "description":  "Complete Complete 3 tasks in master",
+        "rarity":  "common",
+        "icon":  "badge",
+        "unlockCondition":  "Complete 3 tasks in master",
+        "category":  "master"
+    },
+    {
+        "id":  "master-4",
+        "name":  "Master 4",
+        "description":  "Complete Complete 4 tasks in master",
+        "rarity":  "legendary",
+        "icon":  "badge",
+        "unlockCondition":  "Complete 4 tasks in master",
+        "category":  "master"
+    },
+    {
+        "id":  "master-5",
+        "name":  "Master 5",
+        "description":  "Complete Complete 5 tasks in master",
+        "rarity":  "common",
+        "icon":  "badge",
+        "unlockCondition":  "Complete 5 tasks in master",
+        "category":  "master"
+    },
+    {
+        "id":  "master-6",
+        "name":  "Master 6",
+        "description":  "Complete Complete 6 tasks in master",
+        "rarity":  "common",
+        "icon":  "badge",
+        "unlockCondition":  "Complete 6 tasks in master",
+        "category":  "master"
+    },
+    {
+        "id":  "master-7",
+        "name":  "Master 7",
+        "description":  "Complete Complete 7 tasks in master",
+        "rarity":  "epic",
+        "icon":  "badge",
+        "unlockCondition":  "Complete 7 tasks in master",
+        "category":  "master"
+    },
+    {
+        "id":  "master-8",
+        "name":  "Master 8",
+        "description":  "Complete Complete 8 tasks in master",
+        "rarity":  "common",
+        "icon":  "badge",
+        "unlockCondition":  "Complete 8 tasks in master",
+        "category":  "master"
+    },
+    {
+        "id":  "master-9",
+        "name":  "Master 9",
+        "description":  "Complete Complete 9 tasks in master",
+        "rarity":  "common",
+        "icon":  "badge",
+        "unlockCondition":  "Complete 9 tasks in master",
+        "category":  "master"
+    },
+    {
+        "id":  "master-10",
+        "name":  "Master 10",
+        "description":  "Complete Complete 10 tasks in master",
+        "rarity":  "common",
+        "icon":  "badge",
+        "unlockCondition":  "Complete 10 tasks in master",
+        "category":  "master"
+    },
+    {
+        "id":  "master-11",
+        "name":  "Master 11",
+        "description":  "Complete Complete 11 tasks in master",
+        "rarity":  "common",
+        "icon":  "badge",
+        "unlockCondition":  "Complete 11 tasks in master",
+        "category":  "master"
+    },
+    {
+        "id":  "master-12",
+        "name":  "Master 12",
+        "description":  "Complete Complete 12 tasks in master",
+        "rarity":  "common",
+        "icon":  "badge",
+        "unlockCondition":  "Complete 12 tasks in master",
+        "category":  "master"
+    },
+    {
+        "id":  "master-13",
+        "name":  "Master 13",
+        "description":  "Complete Complete 13 tasks in master",
+        "rarity":  "common",
+        "icon":  "badge",
+        "unlockCondition":  "Complete 13 tasks in master",
+        "category":  "master"
+    },
+    {
+        "id":  "master-14",
+        "name":  "Master 14",
+        "description":  "Complete Complete 14 tasks in master",
+        "rarity":  "epic",
+        "icon":  "badge",
+        "unlockCondition":  "Complete 14 tasks in master",
+        "category":  "master"
+    },
+    {
+        "id":  "master-15",
+        "name":  "Master 15",
+        "description":  "Complete Complete 15 tasks in master",
+        "rarity":  "common",
+        "icon":  "badge",
+        "unlockCondition":  "Complete 15 tasks in master",
+        "category":  "master"
+    },
+    {
+        "id":  "master-16",
+        "name":  "Master 16",
+        "description":  "Complete Complete 16 tasks in master",
+        "rarity":  "rare",
+        "icon":  "badge",
+        "unlockCondition":  "Complete 16 tasks in master",
+        "category":  "master"
+    },
+    {
+        "id":  "master-17",
+        "name":  "Master 17",
+        "description":  "Complete Complete 17 tasks in master",
+        "rarity":  "common",
+        "icon":  "badge",
+        "unlockCondition":  "Complete 17 tasks in master",
+        "category":  "master"
+    },
+    {
+        "id":  "master-18",
+        "name":  "Master 18",
+        "description":  "Complete Complete 18 tasks in master",
+        "rarity":  "epic",
+        "icon":  "badge",
+        "unlockCondition":  "Complete 18 tasks in master",
+        "category":  "master"
+    },
+    {
+        "id":  "master-19",
+        "name":  "Master 19",
+        "description":  "Complete Complete 19 tasks in master",
+        "rarity":  "common",
+        "icon":  "badge",
+        "unlockCondition":  "Complete 19 tasks in master",
+        "category":  "master"
+    },
+    {
+        "id":  "master-20",
+        "name":  "Master 20",
+        "description":  "Complete Complete 20 tasks in master",
+        "rarity":  "rare",
+        "icon":  "badge",
+        "unlockCondition":  "Complete 20 tasks in master",
+        "category":  "master"
+    },
+    {
+        "id":  "legend-1",
+        "name":  "Legend 1",
+        "description":  "Complete Complete 1 tasks in legend",
+        "rarity":  "common",
+        "icon":  "badge",
+        "unlockCondition":  "Complete 1 tasks in legend",
+        "category":  "legend"
+    },
+    {
+        "id":  "legend-2",
+        "name":  "Legend 2",
+        "description":  "Complete Complete 2 tasks in legend",
+        "rarity":  "common",
+        "icon":  "badge",
+        "unlockCondition":  "Complete 2 tasks in legend",
+        "category":  "legend"
+    },
+    {
+        "id":  "legend-3",
+        "name":  "Legend 3",
+        "description":  "Complete Complete 3 tasks in legend",
+        "rarity":  "common",
+        "icon":  "badge",
+        "unlockCondition":  "Complete 3 tasks in legend",
+        "category":  "legend"
+    },
+    {
+        "id":  "legend-4",
+        "name":  "Legend 4",
+        "description":  "Complete Complete 4 tasks in legend",
+        "rarity":  "common",
+        "icon":  "badge",
+        "unlockCondition":  "Complete 4 tasks in legend",
+        "category":  "legend"
+    },
+    {
+        "id":  "legend-5",
+        "name":  "Legend 5",
+        "description":  "Complete Complete 5 tasks in legend",
+        "rarity":  "epic",
+        "icon":  "badge",
+        "unlockCondition":  "Complete 5 tasks in legend",
+        "category":  "legend"
+    },
+    {
+        "id":  "legend-6",
+        "name":  "Legend 6",
+        "description":  "Complete Complete 6 tasks in legend",
+        "rarity":  "rare",
+        "icon":  "badge",
+        "unlockCondition":  "Complete 6 tasks in legend",
+        "category":  "legend"
+    },
+    {
+        "id":  "legend-7",
+        "name":  "Legend 7",
+        "description":  "Complete Complete 7 tasks in legend",
+        "rarity":  "common",
+        "icon":  "badge",
+        "unlockCondition":  "Complete 7 tasks in legend",
+        "category":  "legend"
+    },
+    {
+        "id":  "legend-8",
+        "name":  "Legend 8",
+        "description":  "Complete Complete 8 tasks in legend",
+        "rarity":  "epic",
+        "icon":  "badge",
+        "unlockCondition":  "Complete 8 tasks in legend",
+        "category":  "legend"
+    },
+    {
+        "id":  "legend-9",
+        "name":  "Legend 9",
+        "description":  "Complete Complete 9 tasks in legend",
+        "rarity":  "rare",
+        "icon":  "badge",
+        "unlockCondition":  "Complete 9 tasks in legend",
+        "category":  "legend"
+    },
+    {
+        "id":  "legend-10",
+        "name":  "Legend 10",
+        "description":  "Complete Complete 10 tasks in legend",
+        "rarity":  "common",
+        "icon":  "badge",
+        "unlockCondition":  "Complete 10 tasks in legend",
+        "category":  "legend"
+    }
+]
