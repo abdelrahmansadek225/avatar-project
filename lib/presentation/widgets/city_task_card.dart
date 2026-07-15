@@ -166,7 +166,13 @@ class CityTaskCard extends StatelessWidget {
                             const Icon(CupertinoIcons.photo_fill,
                                 color: AvatarColors.darkBlue, size: 14),
                           const SizedBox(width: 6),
-                          Text(isCompleting ? 'UPLOADING' : 'UPLOAD PHOTO',
+                          Text(
+                              isCompleting
+                                  ? 'UPLOADING'
+                                  : task.requiredPhotos > 0 ||
+                                          task.type == TaskType.photo
+                                      ? 'TAKE PHOTO'
+                                      : 'COMPLETE',
                               style: const TextStyle(
                                   color: AvatarColors.darkBlue,
                                   fontWeight: FontWeight.w800,

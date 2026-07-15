@@ -44,11 +44,25 @@ class City {
 
   int get completedTasksCount => tasks.where((task) => task.isCompleted).length;
 
-  String get displayImageUrl => imageUrl.startsWith('assets/')
-      ? imageUrl
-      : wikiImageUrl?.isNotEmpty == true
-          ? wikiImageUrl!
-          : imageUrl;
+  String get displayImageUrl {
+    final localImageUrl = imageUrl.trim();
+    if (localImageUrl.startsWith('assets/images/cities/')) {
+      return localImageUrl;
+    }
+    return fallbackAssetPath;
+  }
+
+  /// Local bundled asset used for every city image surface.
+  String get fallbackAssetPath {
+    final localImageUrl = imageUrl.trim();
+    if (localImageUrl.startsWith('assets/images/cities/')) {
+      return localImageUrl;
+    }
+    return 'assets/images/cities/$id.jpg';
+  }
+
+  bool get hasMapPosition =>
+      (latitude != null && longitude != null) || polygon.coordinates.isNotEmpty;
 
   String get searchBlob {
     final buffer = StringBuffer()
@@ -134,27 +148,37 @@ class City {
   }
 
   factory City.fromJson(Map<String, dynamic> json) {
+    final polygonRaw = json['polygon'];
+    final polygon = polygonRaw is Map<String, dynamic>
+        ? GeoJsonPolygon.fromJson(polygonRaw)
+        : polygonRaw is Map
+            ? GeoJsonPolygon.fromJson(Map<String, dynamic>.from(polygonRaw))
+            : GeoJsonPolygon.empty(nameEn: (json['name'] as String?) ?? '');
+
     return City(
-      id: json['id'],
-      name: json['name'],
-      nameAr: json['nameAr'],
-      description: json['description'],
-      region: json['region'],
-      imageUrl: json['imageUrl'],
-      wikiSummary: json['wikiSummary'],
-      wikiSourceUrl: json['wikiSourceUrl'],
-      wikiImageUrl: json['wikiImageUrl'],
+      id: (json['id'] as String?) ?? '',
+      name: (json['name'] as String?) ?? '',
+      nameAr: (json['nameAr'] as String?) ?? (json['name'] as String?) ?? '',
+      description: (json['description'] as String?) ?? '',
+      region: (json['region'] as String?) ?? '',
+      imageUrl: (json['imageUrl'] as String?) ?? '',
+      wikiSummary: json['wikiSummary'] as String?,
+      wikiSourceUrl: json['wikiSourceUrl'] as String?,
+      wikiImageUrl: json['wikiImageUrl'] as String?,
       latitude: (json['latitude'] as num?)?.toDouble(),
       longitude: (json['longitude'] as num?)?.toDouble(),
-      polygon: GeoJsonPolygon.fromJson(
-          json['polygon']), // Assuming GeoJSON will be nested under 'polygon'
-      tasks: (json['tasks'] as List).map((t) => CityTask.fromJson(t)).toList(),
-      badges: (json['badges'] as List? ?? [])
-          .map((b) => Badge.fromJson(b))
+      polygon: polygon,
+      tasks: ((json['tasks'] as List?) ?? const [])
+          .whereType<Map>()
+          .map((t) => CityTask.fromJson(Map<String, dynamic>.from(t)))
           .toList(),
-      history: json['history'] ?? '',
-      population: json['population'] ?? '',
-      founded: json['founded'] ?? '',
+      badges: ((json['badges'] as List?) ?? const [])
+          .whereType<Map>()
+          .map((b) => Badge.fromJson(Map<String, dynamic>.from(b)))
+          .toList(),
+      history: (json['history'] as String?) ?? '',
+      population: (json['population'] as String?) ?? '',
+      founded: (json['founded'] as String?) ?? '',
     );
   }
 }
@@ -190,16 +214,21 @@ class CityTask {
   }
 
   factory CityTask.fromJson(Map<String, dynamic> json) {
+    final typeName = (json['type'] as String?) ?? 'photo';
     return CityTask(
-      id: json['id'],
-      title: json['title'],
-      description: json['description'],
-      type: TaskType.values
-          .firstWhere((e) => e.toString() == 'TaskType.${json['type']}'),
-      requiredPhotos: json['requiredPhotos'] ?? 1,
-      locationHint: json['locationHint'] ?? '',
-      reward: TaskReward.fromJson(json['reward']),
-      isCompleted: json['isCompleted'] ?? false,
+      id: (json['id'] as String?) ?? '',
+      title: (json['title'] as String?) ?? '',
+      description: (json['description'] as String?) ?? '',
+      type: TaskType.values.firstWhere(
+        (e) => e.name == typeName,
+        orElse: () => TaskType.photo,
+      ),
+      requiredPhotos: (json['requiredPhotos'] as num?)?.toInt() ?? 1,
+      locationHint: (json['locationHint'] as String?) ?? '',
+      reward: TaskReward.fromJson(
+        Map<String, dynamic>.from((json['reward'] as Map?) ?? const {'xp': 0}),
+      ),
+      isCompleted: json['isCompleted'] == true,
     );
   }
 }
@@ -216,10 +245,10 @@ class TaskReward {
 
   factory TaskReward.fromJson(Map<String, dynamic> json) {
     return TaskReward(
-      xp: json['xp'],
-      badgeId: json['badgeId'],
-      frameId: json['frameId'],
-      title: json['title'],
+      xp: (json['xp'] as num?)?.toInt() ?? 0,
+      badgeId: json['badgeId'] as String?,
+      frameId: json['frameId'] as String?,
+      title: json['title'] as String?,
     );
   }
 }
@@ -242,14 +271,17 @@ class Badge {
   });
 
   factory Badge.fromJson(Map<String, dynamic> json) {
+    final rarityName = (json['rarity'] as String?) ?? 'common';
     return Badge(
-      id: json['id'],
-      name: json['name'],
-      description: json['description'],
-      rarity: Rarity.values
-          .firstWhere((e) => e.toString() == 'Rarity.${json['rarity']}'),
-      cityId: json['cityId'],
-      isEarned: json['isEarned'] ?? false,
+      id: (json['id'] as String?) ?? '',
+      name: (json['name'] as String?) ?? '',
+      description: (json['description'] as String?) ?? '',
+      rarity: Rarity.values.firstWhere(
+        (e) => e.name == rarityName,
+        orElse: () => Rarity.common,
+      ),
+      cityId: (json['cityId'] as String?) ?? '',
+      isEarned: json['isEarned'] == true,
     );
   }
 }
@@ -273,6 +305,19 @@ enum Rarity {
 }
 
 class UserProfile {
+  static const List<String> starterUnlockedCities = [
+    'cairo',
+    'alexandria',
+    'giza',
+    'luxor',
+    'aswan',
+    'dahab',
+    'faiyum',
+    'red-sea',
+    'south-sinai',
+    'matrouh',
+  ];
+
   final String id;
   final String displayName;
   final String avatarUrl;
@@ -304,21 +349,28 @@ class UserProfile {
   });
 
   factory UserProfile.fromJson(Map<String, dynamic> json) {
+    List<String> stringList(dynamic value) {
+      if (value is! List) return const [];
+      return value.map((item) => item.toString()).toList();
+    }
+
     return UserProfile(
-      id: json['id'],
-      displayName: json['displayName'],
-      avatarUrl: json['avatarUrl'] ?? '',
-      selectedFrameId: json['selectedFrameId'] ?? 'gold-1',
-      selectedTitleId: json['selectedTitleId'] ?? 'novice-explorer',
-      featuredBadgeIds: List<String>.from(json['featuredBadgeIds'] ?? const []),
-      earnedBadges: List<String>.from(json['earnedBadges'] ?? const []),
-      unlockedFrames:
-          List<String>.from(json['unlockedFrames'] ?? const ['gold-1']),
-      unlockedCities: List<String>.from(json['unlockedCities'] ?? const []),
-      completedTasks: List<String>.from(json['completedTasks'] ?? const []),
-      favoriteCities: List<String>.from(json['favoriteCities'] ?? const []),
-      totalXP: (json['totalXP'] ?? 0) as int,
-      level: (json['level'] ?? 1) as int,
+      id: (json['id'] as String?) ?? 'guest',
+      displayName: (json['displayName'] as String?) ?? 'Explorer',
+      avatarUrl: (json['avatarUrl'] as String?) ?? '',
+      selectedFrameId: (json['selectedFrameId'] as String?) ?? 'gold-1',
+      selectedTitleId:
+          (json['selectedTitleId'] as String?) ?? 'novice-explorer',
+      featuredBadgeIds: stringList(json['featuredBadgeIds']),
+      earnedBadges: stringList(json['earnedBadges']),
+      unlockedFrames: stringList(json['unlockedFrames']).isEmpty
+          ? <String>['gold-1']
+          : stringList(json['unlockedFrames']),
+      unlockedCities: stringList(json['unlockedCities']),
+      completedTasks: stringList(json['completedTasks']),
+      favoriteCities: stringList(json['favoriteCities']),
+      totalXP: (json['totalXP'] as num?)?.toInt() ?? 0,
+      level: (json['level'] as num?)?.toInt() ?? 1,
     );
   }
 

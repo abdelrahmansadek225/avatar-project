@@ -1,6 +1,8 @@
 import 'dart:async';
 import 'dart:convert';
 import 'dart:math' as math;
+import 'dart:typed_data';
+import 'package:firebase_auth/firebase_auth.dart';
 import 'package:flutter/material.dart' hide Badge;
 import 'package:flutter/services.dart' show rootBundle;
 import 'package:geolocator/geolocator.dart';
@@ -37,27 +39,119 @@ class AvatarProvider with ChangeNotifier {
   Position? currentLocation;
   StreamSubscription<Position>? _locationSubscription;
   final Set<String> _uploadingTaskIds = {};
+  bool isLoading = true;
+  bool isUploadingAvatar = false;
+  Uint8List? localAvatarBytes;
+  String? initError;
 
   Future<void> init() async {
-    await repository.init();
-    profile = await getUserProfileUseCase.call();
-    await _loadProfileAssets();
-    cities = await getCitiesUseCase.execute(profile!.unlockedCities);
-    await _syncProfileRewards();
+    isLoading = true;
+    initError = null;
+    notifyListeners();
 
     try {
-      currentLocation = await getLocationUseCase.getCurrent();
+      await repository.init();
+
+      try {
+        profile = await getUserProfileUseCase
+            .call()
+            .timeout(const Duration(seconds: 4));
+      } catch (error, stackTrace) {
+        debugPrint('Failed to load user profile: $error');
+        debugPrintStack(stackTrace: stackTrace);
+        profile = null;
+      }
+
+      // Guarantees XP/unlocks work even if cloud profile fetch fails.
+      profile ??= UserProfile(
+        id: 'local',
+        displayName: 'Explorer',
+        avatarUrl: '',
+        selectedFrameId: 'gold-1',
+        selectedTitleId: 'novice-explorer',
+        featuredBadgeIds: <String>[],
+        earnedBadges: <String>[],
+        unlockedFrames: <String>['gold-1'],
+        unlockedCities: List<String>.from(UserProfile.starterUnlockedCities),
+        completedTasks: <String>[],
+        favoriteCities: <String>[],
+        totalXP: 0,
+        level: 1,
+      );
+
+      // Prefer Google / Firebase Auth photo when profile has no custom avatar.
+      final authPhoto = FirebaseAuth.instance.currentUser?.photoURL;
+      if ((profile!.avatarUrl.isEmpty) &&
+          authPhoto != null &&
+          authPhoto.isNotEmpty) {
+        profile = profile!.copyWith(avatarUrl: authPhoto);
+        unawaited(repository.saveUserProfile(profile!));
+      }
+
+      if (profile!.avatarUrl.startsWith('localavatar://')) {
+        localAvatarBytes =
+            await repository.loadLocalAvatarBytes(profile!.avatarUrl);
+      }
+
+      // Show profile / unlock counts immediately while cities load.
+      notifyListeners();
+
+      try {
+        await _loadProfileAssets().timeout(const Duration(seconds: 3));
+      } catch (error, stackTrace) {
+        debugPrint('Failed to load frames/titles: $error');
+        debugPrintStack(stackTrace: stackTrace);
+      }
+
+      cities = await getCitiesUseCase
+          .execute(profile!.unlockedCities)
+          .timeout(const Duration(seconds: 8));
+      _hydrateTaskCompletionFromProfile();
+
+      // Persist rewards locally; do not block UI on cloud sync.
+      unawaited(_syncProfileRewards());
+    } catch (error, stackTrace) {
+      debugPrint('AvatarProvider.init failed: $error');
+      debugPrintStack(stackTrace: stackTrace);
+      initError =
+          'Could not load cities (${error.runtimeType}). Tap Cities → Retry.';
+    } finally {
+      isLoading = false;
+      notifyListeners();
+    }
+
+    // Location + wiki after UI is ready — GPS can hang forever on emulators.
+    unawaited(_finishOptionalStartup());
+  }
+
+  Future<void> _finishOptionalStartup() async {
+    try {
+      currentLocation = await getLocationUseCase
+          .getCurrent()
+          .timeout(const Duration(seconds: 5));
       await _unlockCitiesAtCurrentLocation();
+      notifyListeners();
     } catch (_) {
       // Location access is optional until the user grants permission.
     }
-
-    notifyListeners();
     unawaited(_enrichAllCitiesInBackground());
+  }
+
+  void _hydrateTaskCompletionFromProfile() {
+    final completed = profile?.completedTasks ?? const <String>[];
+    if (completed.isEmpty) return;
+    for (final city in cities) {
+      for (final task in city.tasks) {
+        if (completed.contains(task.id)) {
+          task.isCompleted = true;
+        }
+      }
+    }
   }
 
   Future<void> _enrichAllCitiesInBackground() async {
     const concurrency = 4;
+    var hasChanges = false;
     final pending = List<City>.from(cities);
     final workers = List.generate(concurrency, (_) async {
       while (pending.isNotEmpty) {
@@ -68,7 +162,7 @@ class AvatarProvider with ChangeNotifier {
           final index = cities.indexWhere((item) => item.id == city.id);
           if (index == -1) continue;
           cities[index] = enriched;
-          notifyListeners();
+          hasChanges = true;
         } catch (_) {
           // Keep going; a single city's image/summary failing shouldn't
           // stop the rest from loading.
@@ -76,6 +170,7 @@ class AvatarProvider with ChangeNotifier {
       }
     });
     await Future.wait(workers);
+    if (hasChanges) notifyListeners();
   }
 
   void startLocationTracking() {
@@ -108,6 +203,22 @@ class AvatarProvider with ChangeNotifier {
       return const UnlockStatus.unlockable();
     }
 
+    // Fallback when polygon data is empty/simplified: unlock near city center.
+    final centerLat = city.latitude;
+    final centerLng = city.longitude;
+    if (centerLat != null && centerLng != null) {
+      final meters = Geolocator.distanceBetween(
+        currentLatLng.latitude,
+        currentLatLng.longitude,
+        centerLat,
+        centerLng,
+      );
+      if (meters <= 45000) {
+        return const UnlockStatus.unlockable();
+      }
+      return UnlockStatus.locked(meters);
+    }
+
     return const UnlockStatus.locked(double.infinity);
   }
 
@@ -115,38 +226,75 @@ class AvatarProvider with ChangeNotifier {
 
   Future<void> completeTask(City city, CityTask task) async {
     if (profile == null || task.isCompleted) return;
+    if (profile!.completedTasks.contains(task.id)) {
+      task.isCompleted = true;
+      _setCityTaskCompleted(city.id, task.id);
+      notifyListeners();
+      return;
+    }
 
-    final selectedImage = await _imagePicker.pickImage(
-      source: ImageSource.gallery,
-      imageQuality: 88,
-      maxWidth: 2400,
-    );
-    if (selectedImage == null) return;
+    final needsPhoto = task.requiredPhotos > 0 || task.type == TaskType.photo;
+    XFile? selectedImage;
+
+    if (needsPhoto) {
+      try {
+        selectedImage = await _imagePicker.pickImage(
+          source: ImageSource.camera,
+          imageQuality: 88,
+          maxWidth: 2400,
+        );
+      } catch (error) {
+        debugPrint('Camera pick failed, falling back to gallery: $error');
+      }
+      // Camera unavailable / cancelled — fall back to gallery.
+      selectedImage ??= await _imagePicker.pickImage(
+        source: ImageSource.gallery,
+        imageQuality: 88,
+        maxWidth: 2400,
+      );
+      if (selectedImage == null) {
+        throw const PhotoPickCanceledException();
+      }
+    }
 
     _uploadingTaskIds.add(task.id);
     notifyListeners();
 
     try {
-      final bytes = await selectedImage.readAsBytes();
-      final photoUrl = await uploadTaskPhotoUseCase.call(
-        cityId: city.id,
-        taskId: task.id,
-        fileName: selectedImage.name,
-        bytes: bytes,
-        contentType: selectedImage.mimeType,
-      );
+      String photoUrl = '';
+      if (selectedImage != null) {
+        try {
+          final bytes = await selectedImage.readAsBytes();
+          photoUrl = await uploadTaskPhotoUseCase.call(
+            cityId: city.id,
+            taskId: task.id,
+            fileName: selectedImage.name.isNotEmpty
+                ? selectedImage.name
+                : '${task.id}.jpg',
+            bytes: bytes,
+            contentType: selectedImage.mimeType,
+          );
+        } catch (error, stackTrace) {
+          // Still award XP locally when Storage is misconfigured/offline.
+          debugPrint(
+              'Task photo upload failed for ${city.id}/${task.id}: $error');
+          debugPrintStack(stackTrace: stackTrace);
+        }
 
-      await repository.saveTaskPhotoCompletion(
-        cityId: city.id,
-        taskId: task.id,
-        taskName: task.title,
-        photoUrl: photoUrl,
-        xpAwarded: task.reward.xp,
-      );
+        await repository.saveTaskPhotoCompletion(
+          cityId: city.id,
+          taskId: task.id,
+          taskName: task.title,
+          photoUrl: photoUrl,
+          xpAwarded: task.reward.xp,
+        );
+      } else {
+        await completeTaskUseCase.call(city.id, task.id);
+      }
 
       await _markTaskCompleted(city, task);
     } catch (error, stackTrace) {
-      debugPrint('Task photo upload failed for ${city.id}/${task.id}: $error');
+      debugPrint('Task completion failed for ${city.id}/${task.id}: $error');
       debugPrintStack(stackTrace: stackTrace);
       rethrow;
     } finally {
@@ -158,13 +306,15 @@ class AvatarProvider with ChangeNotifier {
   Future<void> _markTaskCompleted(City city, CityTask task) async {
     if (profile == null) return;
 
+    final alreadyCompleted = profile!.completedTasks.contains(task.id);
     final completedTasks = List<String>.from(profile!.completedTasks);
-    if (!completedTasks.contains(task.id)) {
+    if (!alreadyCompleted) {
       completedTasks.add(task.id);
     }
     final earnedBadges = List<String>.from(profile!.earnedBadges);
-    var totalXP = profile!.totalXP + task.reward.xp;
-    var level = (totalXP ~/ 1000) + 1;
+    final totalXP =
+        alreadyCompleted ? profile!.totalXP : profile!.totalXP + task.reward.xp;
+    final level = (totalXP ~/ 1000) + 1;
     final unlockedFrames = List<String>.from(profile!.unlockedFrames);
 
     task.isCompleted = true;
@@ -244,6 +394,59 @@ class AvatarProvider with ChangeNotifier {
     );
     await repository.saveUserProfile(profile!);
     notifyListeners();
+  }
+
+  /// Opens camera or gallery, then saves the photo (Storage when available,
+  /// otherwise local device storage so the demo still works).
+  Future<void> updateAvatarPhoto({required ImageSource source}) async {
+    if (profile == null || isUploadingAvatar) return;
+
+    final XFile? selectedImage;
+    try {
+      selectedImage = await _imagePicker.pickImage(
+        source: source,
+        imageQuality: 85,
+        maxWidth: 1200,
+        requestFullMetadata: false,
+      );
+    } catch (error, stackTrace) {
+      debugPrint('Avatar pick failed ($source): $error');
+      debugPrintStack(stackTrace: stackTrace);
+      rethrow;
+    }
+    if (selectedImage == null) {
+      throw const PhotoPickCanceledException();
+    }
+
+    isUploadingAvatar = true;
+    notifyListeners();
+    try {
+      final bytes = await selectedImage.readAsBytes();
+      if (bytes.isEmpty) {
+        throw Exception('Selected image was empty. Please try another photo.');
+      }
+      try {
+        final photoUrl = await repository.uploadProfilePhoto(
+          fileName: selectedImage.name.isNotEmpty
+              ? selectedImage.name
+              : 'avatar.jpg',
+          bytes: bytes,
+          contentType: selectedImage.mimeType,
+        );
+        localAvatarBytes = null;
+        await updateProfile(avatarUrl: photoUrl);
+      } catch (error, stackTrace) {
+        // Storage may be disabled — keep a local avatar for the demo.
+        debugPrint('Profile Storage upload failed, using local avatar: $error');
+        debugPrintStack(stackTrace: stackTrace);
+        final localUrl = await repository.saveLocalAvatarBytes(bytes);
+        localAvatarBytes = bytes;
+        await updateProfile(avatarUrl: localUrl);
+      }
+    } finally {
+      isUploadingAvatar = false;
+      notifyListeners();
+    }
   }
 
   bool isCityUnlocked(String cityId) {
@@ -521,4 +724,11 @@ Color _hexColor(String? value) {
     return const Color(0xFFFFC857);
   }
   return Color(int.parse(value.substring(1), radix: 16) | 0xFF000000);
+}
+
+class PhotoPickCanceledException implements Exception {
+  const PhotoPickCanceledException();
+
+  @override
+  String toString() => 'Photo selection was canceled.';
 }

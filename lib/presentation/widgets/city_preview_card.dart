@@ -36,7 +36,12 @@ class CityPreviewCard extends StatelessWidget {
             children: [
               ClipRRect(
                 borderRadius: BorderRadius.circular(16.0),
-                child: NetworkCityImage(url: city.displayImageUrl, width: 130, height: 180),
+                child: NetworkCityImage(
+                  url: city.displayImageUrl,
+                  fallbackAsset: city.fallbackAssetPath,
+                  width: 130,
+                  height: 180,
+                ),
               ),
               Expanded(
                 child: Padding(

@@ -1,4 +1,3 @@
-import 'package:cached_network_image/cached_network_image.dart';
 import 'package:flutter/cupertino.dart';
 import 'package:flutter/material.dart' hide Badge;
 import 'package:provider/provider.dart';
@@ -143,11 +142,10 @@ class _DashboardViewState extends State<DashboardView> {
       if (!mounted) return;
       for (final city in cities.take(6)) {
         final url = city.displayImageUrl;
-        if (url.isEmpty || !_prefetched.add(url)) continue;
-        final provider = url.startsWith('assets/')
-            ? AssetImage(url) as ImageProvider
-            : CachedNetworkImageProvider(url);
-        precacheImage(provider, context);
+        if (!url.startsWith('assets/images/cities/') || !_prefetched.add(url)) {
+          continue;
+        }
+        precacheImage(AssetImage(url), context);
       }
     });
   }
@@ -198,7 +196,11 @@ class _FavoriteCityCard extends StatelessWidget {
         child: Stack(
           fit: StackFit.expand,
           children: [
-            NetworkCityImage(url: city!.displayImageUrl, fit: BoxFit.cover),
+            NetworkCityImage(
+              url: city!.displayImageUrl,
+              fallbackAsset: city!.fallbackAssetPath,
+              fit: BoxFit.cover,
+            ),
             DecoratedBox(
               decoration: BoxDecoration(
                 gradient: LinearGradient(
@@ -445,7 +447,11 @@ class _CityFocusCard extends StatelessWidget {
           child: Stack(
             fit: StackFit.expand,
             children: [
-              NetworkCityImage(url: city.displayImageUrl, fit: BoxFit.cover),
+              NetworkCityImage(
+                url: city.displayImageUrl,
+                fallbackAsset: city.fallbackAssetPath,
+                fit: BoxFit.cover,
+              ),
               DecoratedBox(
                 decoration: BoxDecoration(
                   gradient: LinearGradient(

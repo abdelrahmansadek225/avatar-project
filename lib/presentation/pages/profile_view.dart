@@ -1,7 +1,10 @@
+import 'dart:typed_data';
+
 import 'package:cached_network_image/cached_network_image.dart';
 import 'package:firebase_auth/firebase_auth.dart';
 import 'package:flutter/cupertino.dart';
 import 'package:flutter/material.dart' hide Badge;
+import 'package:image_picker/image_picker.dart';
 import 'package:provider/provider.dart';
 
 import '../../core/theme/avatar_colors.dart';
@@ -22,13 +25,11 @@ class ProfileView extends StatefulWidget {
 
 class _ProfileViewState extends State<ProfileView> {
   final _nameController = TextEditingController();
-  final _avatarController = TextEditingController();
   String? _syncedProfileId;
 
   @override
   void dispose() {
     _nameController.dispose();
-    _avatarController.dispose();
     super.dispose();
   }
 
@@ -46,7 +47,6 @@ class _ProfileViewState extends State<ProfileView> {
     if (_syncedProfileId != profile.id) {
       _syncedProfileId = profile.id;
       _nameController.text = profile.displayName;
-      _avatarController.text = profile.avatarUrl;
     }
 
     final avatarUrl =
@@ -91,45 +91,83 @@ class _ProfileViewState extends State<ProfileView> {
                 child: Column(
                   children: [
                     Stack(
-                      alignment: Alignment.bottomRight,
+                      clipBehavior: Clip.none,
+                      alignment: Alignment.center,
                       children: [
-                        Container(
-                          width: 124,
-                          height: 124,
-                          padding: const EdgeInsets.all(5),
-                          decoration: BoxDecoration(
-                            shape: BoxShape.circle,
-                            border: Border.all(
-                                color: selectedFrame.color, width: 4),
-                            boxShadow: [
-                              BoxShadow(
-                                  color: selectedFrame.color
-                                      .withValues(alpha: 0.3),
-                                  blurRadius: 24)
-                            ],
-                          ),
-                          child: ClipOval(
-                            child: avatarUrl.isNotEmpty
-                                ? CachedNetworkImage(
-                                    imageUrl: avatarUrl,
-                                    fit: BoxFit.cover,
-                                    errorWidget: (_, __, ___) =>
-                                        _AvatarFallback(),
-                                  )
-                                : _AvatarFallback(),
+                        CupertinoButton(
+                          padding: EdgeInsets.zero,
+                          onPressed: provider.isUploadingAvatar
+                              ? null
+                              : () => _changeAvatar(context, provider),
+                          child: Container(
+                            width: 124,
+                            height: 124,
+                            padding: const EdgeInsets.all(5),
+                            decoration: BoxDecoration(
+                              shape: BoxShape.circle,
+                              border: Border.all(
+                                  color: selectedFrame.color, width: 4),
+                              boxShadow: [
+                                BoxShadow(
+                                    color: selectedFrame.color
+                                        .withValues(alpha: 0.3),
+                                    blurRadius: 24)
+                              ],
+                            ),
+                            child: ClipOval(
+                              child: provider.isUploadingAvatar
+                                  ? const ColoredBox(
+                                      color: AvatarColors.darkSurface,
+                                      child: Center(
+                                        child: CupertinoActivityIndicator(),
+                                      ),
+                                    )
+                                  : _buildAvatarImage(
+                                      avatarUrl, provider.localAvatarBytes),
+                            ),
                           ),
                         ),
-                        Container(
-                          padding: const EdgeInsets.symmetric(
-                              horizontal: 10, vertical: 5),
-                          decoration: ShapeDecoration(
-                              color: selectedFrame.color,
-                              shape: const StadiumBorder()),
-                          child: Text('Lv.${profile.level}',
-                              style: const TextStyle(
-                                  color: AvatarColors.darkBlue,
-                                  fontWeight: FontWeight.bold,
-                                  fontSize: 12)),
+                        Positioned(
+                          right: 0,
+                          bottom: 0,
+                          child: CupertinoButton(
+                            padding: EdgeInsets.zero,
+                            minimumSize: const Size(36, 36),
+                            onPressed: provider.isUploadingAvatar
+                                ? null
+                                : () => _changeAvatar(context, provider),
+                            child: Container(
+                              width: 36,
+                              height: 36,
+                              decoration: BoxDecoration(
+                                color: AvatarColors.gold,
+                                shape: BoxShape.circle,
+                                border: Border.all(
+                                    color: AvatarColors.darkBlue, width: 2),
+                              ),
+                              child: const Icon(
+                                CupertinoIcons.camera_fill,
+                                size: 16,
+                                color: AvatarColors.darkBlue,
+                              ),
+                            ),
+                          ),
+                        ),
+                        Positioned(
+                          left: 0,
+                          top: 0,
+                          child: Container(
+                            padding: const EdgeInsets.symmetric(
+                                horizontal: 10, vertical: 5),
+                            decoration: ShapeDecoration(
+                                color: selectedFrame.color,
+                                shape: const StadiumBorder()),
+                            child: Text('Lv.${profile.level}',
+                                style: const TextStyle(
+                                    color: AvatarColors.darkBlue,
+                                    fontWeight: FontWeight.bold,
+                                    fontSize: 12)),
+                          ),
                         ),
                       ],
                     ),
@@ -172,31 +210,36 @@ class _ProfileViewState extends State<ProfileView> {
               const SizedBox(height: 14),
 
               // Stats grid using StatTile
-              GridView.count(
-                crossAxisCount: 2,
-                shrinkWrap: true,
-                physics: const NeverScrollableScrollPhysics(),
-                crossAxisSpacing: 12,
-                mainAxisSpacing: 12,
-                childAspectRatio: 1.45,
-                children: [
-                  StatTile(
-                      icon: CupertinoIcons.location_solid,
-                      value: '${profile.unlockedCities.length}',
-                      label: 'Cities Unlocked'),
-                  StatTile(
-                      icon: CupertinoIcons.check_mark_circled_solid,
-                      value: '${profile.completedTasks.length}',
-                      label: 'Tasks Done'),
-                  StatTile(
-                      icon: CupertinoIcons.star_fill,
-                      value: '${profile.earnedBadges.length}',
-                      label: 'Badges'),
-                  StatTile(
-                      icon: CupertinoIcons.photo_fill,
-                      value: '${profile.unlockedFrames.length}',
-                      label: 'Frames'),
-                ],
+              LayoutBuilder(
+                builder: (context, constraints) {
+                  final isNarrow = constraints.maxWidth < 360;
+                  return GridView.count(
+                    crossAxisCount: 2,
+                    shrinkWrap: true,
+                    physics: const NeverScrollableScrollPhysics(),
+                    crossAxisSpacing: 12,
+                    mainAxisSpacing: 12,
+                    childAspectRatio: isNarrow ? 1.25 : 1.45,
+                    children: [
+                      StatTile(
+                          icon: CupertinoIcons.location_solid,
+                          value: '${profile.unlockedCities.length}',
+                          label: 'Cities Unlocked'),
+                      StatTile(
+                          icon: CupertinoIcons.check_mark_circled_solid,
+                          value: '${profile.completedTasks.length}',
+                          label: 'Tasks Done'),
+                      StatTile(
+                          icon: CupertinoIcons.star_fill,
+                          value: '${profile.earnedBadges.length}',
+                          label: 'Badges'),
+                      StatTile(
+                          icon: CupertinoIcons.photo_fill,
+                          value: '${profile.unlockedFrames.length}',
+                          label: 'Frames'),
+                    ],
+                  );
+                },
               ),
               const SizedBox(height: 16),
 
@@ -219,20 +262,47 @@ class _ProfileViewState extends State<ProfileView> {
                     _TextField(
                         controller: _nameController,
                         placeholder: 'Display name'),
-                    const SizedBox(height: 10),
-                    _TextField(
-                        controller: _avatarController,
-                        placeholder: 'Avatar photo URL'),
                     const SizedBox(height: 12),
+                    SizedBox(
+                      width: double.infinity,
+                      child: CupertinoButton(
+                        padding: const EdgeInsets.symmetric(vertical: 12),
+                        color: AvatarColors.darkSurface,
+                        borderRadius: BorderRadius.circular(14),
+                        onPressed: provider.isUploadingAvatar
+                            ? null
+                            : () => _changeAvatar(context, provider),
+                        child: Row(
+                          mainAxisAlignment: MainAxisAlignment.center,
+                          children: [
+                            if (provider.isUploadingAvatar)
+                              const CupertinoActivityIndicator()
+                            else
+                              const Icon(CupertinoIcons.camera_fill,
+                                  color: AvatarColors.gold, size: 18),
+                            const SizedBox(width: 8),
+                            Text(
+                              provider.isUploadingAvatar
+                                  ? 'Uploading photo…'
+                                  : 'Upload photo from phone',
+                              style: const TextStyle(
+                                color: Colors.white,
+                                fontWeight: FontWeight.w700,
+                              ),
+                            ),
+                          ],
+                        ),
+                      ),
+                    ),
+                    const SizedBox(height: 10),
                     SizedBox(
                       width: double.infinity,
                       child: CupertinoButton.filled(
                         padding: const EdgeInsets.symmetric(vertical: 12),
                         onPressed: () => provider.updateProfile(
                           displayName: _nameController.text,
-                          avatarUrl: _avatarController.text,
                         ),
-                        child: const Text('Save changes'),
+                        child: const Text('Save name'),
                       ),
                     ),
                   ],
@@ -282,6 +352,82 @@ class _ProfileViewState extends State<ProfileView> {
         ),
       ),
     );
+  }
+
+  Widget _buildAvatarImage(String avatarUrl, Uint8List? localBytes) {
+    if (avatarUrl.startsWith('localavatar://') && localBytes != null) {
+      return Image.memory(localBytes, fit: BoxFit.cover);
+    }
+    if (avatarUrl.isNotEmpty && !avatarUrl.startsWith('localavatar://')) {
+      return CachedNetworkImage(
+        imageUrl: avatarUrl,
+        fit: BoxFit.cover,
+        errorWidget: (_, __, ___) => _AvatarFallback(),
+      );
+    }
+    return _AvatarFallback();
+  }
+
+  Future<void> _changeAvatar(
+      BuildContext context, AvatarProvider provider) async {
+    final source = await showCupertinoModalPopup<ImageSource>(
+      context: context,
+      builder: (context) => CupertinoActionSheet(
+        title: const Text('Profile photo'),
+        message: const Text('Take a new photo or choose one from your gallery'),
+        actions: [
+          CupertinoActionSheetAction(
+            onPressed: () => Navigator.pop(context, ImageSource.camera),
+            child: const Text('Take photo'),
+          ),
+          CupertinoActionSheetAction(
+            onPressed: () => Navigator.pop(context, ImageSource.gallery),
+            child: const Text('Choose from gallery'),
+          ),
+        ],
+        cancelButton: CupertinoActionSheetAction(
+          isDefaultAction: true,
+          onPressed: () => Navigator.pop(context),
+          child: const Text('Cancel'),
+        ),
+      ),
+    );
+    if (source == null || !context.mounted) return;
+
+    try {
+      await provider.updateAvatarPhoto(source: source);
+      if (!context.mounted) return;
+      await showCupertinoDialog<void>(
+        context: context,
+        builder: (context) => CupertinoAlertDialog(
+          title: const Text('Photo updated'),
+          content: const Text('Your profile picture was saved.'),
+          actions: [
+            CupertinoDialogAction(
+              onPressed: () => Navigator.pop(context),
+              child: const Text('OK'),
+            ),
+          ],
+        ),
+      );
+    } on PhotoPickCanceledException {
+      return;
+    } catch (error) {
+      if (!context.mounted) return;
+      await showCupertinoDialog<void>(
+        context: context,
+        builder: (context) => CupertinoAlertDialog(
+          title: const Text('Could not update photo'),
+          content: Text('$error'),
+          actions: [
+            CupertinoDialogAction(
+              onPressed: () => Navigator.pop(context),
+              child: const Text('OK'),
+            ),
+          ],
+        ),
+      );
+    }
   }
 
   Widget _buildTitles(BuildContext context, AvatarProvider provider) {
@@ -458,7 +604,11 @@ class _FavoriteCityPanel extends StatelessWidget {
           child: Stack(
             fit: StackFit.expand,
             children: [
-              NetworkCityImage(url: city!.displayImageUrl, fit: BoxFit.cover),
+              NetworkCityImage(
+                url: city!.displayImageUrl,
+                fallbackAsset: city!.fallbackAssetPath,
+                fit: BoxFit.cover,
+              ),
               DecoratedBox(
                 decoration: BoxDecoration(
                   gradient: LinearGradient(

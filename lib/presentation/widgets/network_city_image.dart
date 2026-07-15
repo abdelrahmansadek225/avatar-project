@@ -1,4 +1,3 @@
-import 'package:cached_network_image/cached_network_image.dart';
 import 'package:flutter/cupertino.dart';
 import '../../core/theme/avatar_colors.dart';
 
@@ -6,12 +5,14 @@ class NetworkCityImage extends StatelessWidget {
   const NetworkCityImage({
     super.key,
     required this.url,
+    this.fallbackAsset,
     this.width,
     this.height,
     this.fit = BoxFit.cover,
   });
 
   final String url;
+  final String? fallbackAsset;
   final double? width;
   final double? height;
   final BoxFit fit;
@@ -19,13 +20,16 @@ class NetworkCityImage extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     final imageUrl = url.trim();
-    if (imageUrl.isEmpty) {
-      return _CityImagePlaceholder(width: width, height: height);
+    if (imageUrl.startsWith('assets/images/cities/')) {
+      return _assetOrPlaceholder(imageUrl);
     }
+    return _assetOrPlaceholder(fallbackAsset);
+  }
 
-    if (imageUrl.startsWith('assets/')) {
+  Widget _assetOrPlaceholder(String? asset) {
+    if (asset != null && asset.startsWith('assets/images/cities/')) {
       return Image.asset(
-        imageUrl,
+        asset,
         width: width,
         height: height,
         fit: fit,
@@ -33,22 +37,7 @@ class NetworkCityImage extends StatelessWidget {
             _CityImagePlaceholder(width: width, height: height),
       );
     }
-
-    return CachedNetworkImage(
-      imageUrl: imageUrl,
-      width: width,
-      height: height,
-      fit: fit,
-      fadeInDuration: const Duration(milliseconds: 160),
-      placeholder: (context, url) => Container(
-        width: width,
-        height: height,
-        color: AvatarColors.darkSurface.withValues(alpha: 0.5),
-        child: const CupertinoActivityIndicator(),
-      ),
-      errorWidget: (context, url, error) =>
-          _CityImagePlaceholder(width: width, height: height),
-    );
+    return _CityImagePlaceholder(width: width, height: height);
   }
 }
 

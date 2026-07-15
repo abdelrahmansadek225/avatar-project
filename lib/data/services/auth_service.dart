@@ -4,7 +4,7 @@ import 'package:google_sign_in/google_sign_in.dart';
 
 class AuthService {
   final FirebaseAuth _auth;
-  GoogleSignIn? _googleSignIn;
+  final GoogleSignIn? _googleSignIn;
 
   AuthService({
     FirebaseAuth? auth,
@@ -42,27 +42,28 @@ class AuthService {
       return _auth.signInWithPopup(provider);
     }
 
-    _googleSignIn ??= GoogleSignIn();
-    final googleUser = await _googleSignIn!.signIn();
-    if (googleUser == null) {
-      throw FirebaseAuthException(
-        code: 'canceled',
-        message: 'Google sign-in was canceled.',
-      );
-    }
+    final googleSignInInstance = _googleSignIn ?? GoogleSignIn.instance;
 
-    final googleAuth = await googleUser.authentication;
+    await googleSignInInstance.initialize();
+
+    final googleUser = await googleSignInInstance.authenticate();
+
+    final googleAuth = googleUser.authentication;
+    final clientAuth = await googleUser.authorizationClient
+        .authorizeScopes(['email', 'profile']);
     final credential = GoogleAuthProvider.credential(
-      accessToken: googleAuth.accessToken,
       idToken: googleAuth.idToken,
+      accessToken: clientAuth.accessToken,
     );
+
     return _auth.signInWithCredential(credential);
   }
 
   Future<void> signOut() async {
+    final googleSignInInstance = _googleSignIn ?? GoogleSignIn.instance;
     await Future.wait([
       _auth.signOut(),
-      if (!kIsWeb && _googleSignIn != null) _googleSignIn!.signOut(),
+      if (!kIsWeb) googleSignInInstance.signOut(),
     ]);
   }
 }

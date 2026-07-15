@@ -11,12 +11,12 @@ dependencies:
     sdk: flutter
   cupertino_icons: ^1.0.2
   provider: ^6.0.5
-  flutter_riverpod: ^2.6.1
-  get_it: ^8.0.3
-  firebase_core: ^3.3.0
-  firebase_auth: ^5.1.4
-  google_sign_in: ^6.2.1
-  latlong2: ^0.9.0
+  flutter_riverpod: ^3.3.2
+  get_it: ^9.2.1
+  firebase_core: ^4.12.1
+  firebase_auth: ^6.5.6
+  google_sign_in: ^7.2.0
+  latlong2: ^0.10.1
   geolocator: ^14.0.2
   cached_network_image: ^3.3.1
   shared_preferences: ^2.2.3
@@ -26,18 +26,19 @@ dependencies:
   equatable: ^2.0.5
   device_preview: ^1.3.1
   image_picker: ^1.2.2
-  firebase_storage: ^12.4.10
-  cloud_firestore: ^5.6.12
+  firebase_storage: ^13.4.5
+  cloud_firestore: ^6.7.1
 
 dev_dependencies:
   flutter_test:
     sdk: flutter
-  flutter_lints: ^3.0.0
+  flutter_lints: ^6.0.0
 
 flutter:
   uses-material-design: true
   assets:
     - assets/images/cities/
+    - assets/data/egypt_cities_lite.json
     - assets/data/egypt_cities_data.json
     - assets/data/egypt_governorates.json
     - assets/data/badges.json

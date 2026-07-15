@@ -45,9 +45,13 @@
 	<true/>
 	<key>UIApplicationSupportsIndirectInputEvents</key>
 	<true/>
+	<key>NSCameraUsageDescription</key>
+	<string>Culture Egypt needs camera access so you can take photos to complete city exploration shots.</string>
 	<key>NSPhotoLibraryUsageDescription</key>
 	<string>Culture Egypt lets you upload photos to complete city exploration tasks.</string>
 	<key>NSPhotoLibraryAddUsageDescription</key>
 	<string>Culture Egypt may save selected exploration photos when you choose to share them.</string>
+	<key>NSLocationWhenInUseUsageDescription</key>
+	<string>Culture Egypt uses your location to unlock nearby cities and exploration areas.</string>
 </dict>
 </plist>

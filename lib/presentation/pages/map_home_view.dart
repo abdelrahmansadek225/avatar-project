@@ -135,7 +135,7 @@ class _MapHomeViewState extends State<MapHomeView> {
                   MarkerLayer(
                     markers: [
                       for (final city in provider.cities)
-                        if (city.polygon.coordinates.isNotEmpty)
+                        if (city.hasMapPosition)
                           Marker(
                             width: 110,
                             height: 90,
@@ -173,11 +173,22 @@ class _MapHomeViewState extends State<MapHomeView> {
                     children: [
                       Pill(
                         icon: CupertinoIcons.location_solid,
-                        text:
-                            '${provider.profile?.unlockedCities.length ?? 0}/${provider.cities.length} unlocked',
+                        text: provider.isLoading && provider.cities.isEmpty
+                            ? 'Loading cities…'
+                            : '${provider.profile?.unlockedCities.length ?? 0}/${provider.cities.length} unlocked',
                       ),
                       const Spacer(),
-                      if (currentLocation != null)
+                      if (provider.initError != null && provider.cities.isEmpty)
+                        CupertinoButton(
+                          padding: EdgeInsets.zero,
+                          onPressed: () => provider.init(),
+                          child: const Pill(
+                            icon: CupertinoIcons.refresh,
+                            text: 'Retry',
+                            foregroundColor: AvatarColors.gold,
+                          ),
+                        )
+                      else if (currentLocation != null)
                         const Pill(
                           icon: CupertinoIcons.location_fill,
                           text: 'Live',

@@ -37,7 +37,11 @@ class CityListCard extends StatelessWidget {
             children: [
               ClipRRect(
                 borderRadius: BorderRadius.circular(16.0),
-                child: NetworkCityImage(url: city.displayImageUrl, fit: BoxFit.cover),
+                child: NetworkCityImage(
+                  url: city.displayImageUrl,
+                  fallbackAsset: city.fallbackAssetPath,
+                  fit: BoxFit.cover,
+                ),
               ),
               Container(
                 decoration: BoxDecoration(

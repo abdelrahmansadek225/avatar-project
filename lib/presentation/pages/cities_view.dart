@@ -147,7 +147,34 @@ class _CitiesViewState extends State<CitiesView> {
                     ),
                   ),
                 ),
-                if (cities.isEmpty)
+                if (provider.isLoading && provider.cities.isEmpty)
+                  const SliverFillRemaining(
+                    child: Center(child: CupertinoActivityIndicator()),
+                  )
+                else if (provider.initError != null && provider.cities.isEmpty)
+                  SliverFillRemaining(
+                    child: Center(
+                      child: Padding(
+                        padding: const EdgeInsets.all(24),
+                        child: Column(
+                          mainAxisSize: MainAxisSize.min,
+                          children: [
+                            Text(
+                              provider.initError!,
+                              textAlign: TextAlign.center,
+                              style: const TextStyle(color: Colors.white70),
+                            ),
+                            const SizedBox(height: 16),
+                            CupertinoButton.filled(
+                              onPressed: () => provider.init(),
+                              child: const Text('Retry'),
+                            ),
+                          ],
+                        ),
+                      ),
+                    ),
+                  )
+                else if (cities.isEmpty)
                   const SliverFillRemaining(
                     child: Center(
                         child: Text('No cities match.',
@@ -163,7 +190,7 @@ class _CitiesViewState extends State<CitiesView> {
                         final itemWidth =
                             (width - (columns - 1) * 14) / columns;
                         final itemHeight =
-                            (itemWidth * 1.38).clamp(250.0, 320.0);
+                            (itemWidth * 1.55).clamp(300.0, 340.0);
 
                         return SliverGrid(
                           gridDelegate:
@@ -286,6 +313,7 @@ class _CityGridCard extends StatelessWidget {
                       const BorderRadius.vertical(top: Radius.circular(22)),
                   child: NetworkCityImage(
                       url: city.displayImageUrl,
+                      fallbackAsset: city.fallbackAssetPath,
                       height: 140,
                       width: double.infinity),
                 ),

@@ -2,7 +2,6 @@ import 'package:firebase_auth/firebase_auth.dart';
 import 'package:flutter/cupertino.dart';
 import 'package:flutter/material.dart' hide Badge;
 import 'package:provider/provider.dart';
-
 import '../../data/repositories/avatar_repository_impl.dart';
 import '../../core/theme/avatar_colors.dart';
 import '../../domain/usecases/avatar_usecases.dart';
@@ -44,7 +43,7 @@ class AuthGate extends StatelessWidget {
 
         final user = snapshot.data;
         if (user == null) {
-          return const LoginView();
+          return LoginView();
         }
 
         return ChangeNotifierProvider(

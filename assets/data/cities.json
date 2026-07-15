@@ -110,7 +110,7 @@
   {
     "id": "fayoum",
     "name": "Fayoum",
-    "image": "assets/images/cities/fayoum.jpg",
+    "image": "assets/images/cities/faiyum.jpg",
     "shortDescription": "An ancient oasis region of waterfalls, pottery villages, fossils, and fertile farmland.",
     "history": "The Fayoum region flourished from pharaonic times and became especially prosperous during the Middle Kingdom and Greco-Roman periods. Archaeological sites, early portraits, and long-established farming communities reveal its deep history.",
     "geography": "Fayoum is a natural depression southwest of Cairo, fed by a Nile channel known as Bahr Youssef. Lake Qarun, dunes, wetlands, and cultivated fields create a varied oasis landscape.",
@@ -170,7 +170,7 @@
     "tourismInformation": "Best explored as a cultural day trip with local transport or a driver; spring brings especially green scenery."
   },
   {
-    "id": "qalyubia", "name": "Qalyubia", "image": "assets/images/cities/qalyubia.jpg",
+    "id": "qalyubia", "name": "Qalyubia", "image": "assets/images/cities/qalyubiya.jpg",
     "shortDescription": "The meeting point of Greater Cairo, fertile Delta gardens, and ancient Heliopolis sites.",
     "history": "The area includes parts of ancient Heliopolis and later became a productive agricultural zone supplying the capital. Qanater El Khayreya transformed irrigation in the nineteenth century.",
     "geography": "Qalyubia sits at the southern apex of the Nile Delta where the river divides, blending metropolitan districts with farmland.",
@@ -290,7 +290,7 @@
     "tourismInformation": "Base in Minya city and arrange official transport or a guide for dispersed archaeological sites. Winter is ideal."
   },
   {
-    "id": "assiut", "name": "Assiut", "image": "assets/images/cities/assiut.jpg",
+    "id": "assiut", "name": "Assiut", "image": "assets/images/cities/asyut.jpg",
     "shortDescription": "An Upper Egyptian center of scholarship, trade, monasteries, and dramatic limestone cliffs.",
     "history": "Ancient Asyut was a strategic provincial capital and caravan hub. The region later became important to Coptic monastic life and remains a major Upper Egyptian university city.",
     "geography": "Assiut occupies a broad Nile valley bordered by high desert escarpments, with agricultural land and routes toward western oases.",

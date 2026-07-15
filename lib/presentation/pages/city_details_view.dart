@@ -86,7 +86,9 @@ class CityDetailsView extends StatelessWidget {
                   fit: StackFit.expand,
                   children: [
                     NetworkCityImage(
-                        url: liveCity.displayImageUrl, fit: BoxFit.cover),
+                        url: liveCity.displayImageUrl,
+                        fallbackAsset: liveCity.fallbackAssetPath,
+                        fit: BoxFit.cover),
                     Container(
                       decoration: BoxDecoration(
                         gradient: LinearGradient(
@@ -339,6 +341,23 @@ class CityDetailsView extends StatelessWidget {
   ) async {
     try {
       await provider.completeTask(city, task);
+    } on PhotoPickCanceledException {
+      if (!context.mounted) return;
+      await showCupertinoDialog<void>(
+        context: context,
+        builder: (context) => CupertinoAlertDialog(
+          title: const Text('No photo selected'),
+          content: const Text(
+            'Take a photo or choose one from your gallery to complete this shot.',
+          ),
+          actions: [
+            CupertinoDialogAction(
+              onPressed: () => Navigator.of(context).pop(),
+              child: const Text('OK'),
+            ),
+          ],
+        ),
+      );
     } catch (error) {
       if (!context.mounted) return;
       await showCupertinoDialog<void>(
